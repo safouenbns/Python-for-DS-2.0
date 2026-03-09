@@ -1,131 +1,90 @@
-# ✈️ Flight Price Prediction
+# 🚦 Metro Interstate Traffic Volume — ML Pipeline
 
-> End-to-end ML pipeline that scrapes real flight data, trains a regression model, and serves predictions via a REST API.
----
-## 🧠 Overview
-
-This project predicts flight ticket prices based on features like airline, route, stops, duration, and days until departure. Data is scraped live from Google Flights using Playwright — no static dataset required.
-
-**Pipeline:** `Web Scraping → EDA → Model Training (MLflow) → FastAPI`
+> Predicting hourly I-94 westbound traffic volume using weather, time, and holiday features.  
+> **Dataset:** [UCI ML Repository](https://archive.ics.uci.edu/dataset/492/metro+interstate+traffic+volume) | 48,204 rows | Regression
 
 ---
 
-## 📁 Project Structure
-
-```
-flight-price-prediction/
-├── data/
-│   ├── raw/                # Raw scraped CSVs
-│   └── processed/          # Cleaned data
-├── notebooks/
-│   ├── 01_EDA.ipynb
-│   └── 02_modeling.ipynb
-├── src/
-│   ├── scraper.py          # Google Flights scraper
-│   ├── preprocess.py       # Data cleaning & feature engineering
-│   └── train.py            # Model training + MLflow logging
-├── api/
-│   ├── main.py             # FastAPI app
-│   ├── model.py            # Model loading
-│   └── schemas.py          # Input/output schemas
-├── requirements.txt
-└── README.md
-```
-
----
-
-## ⚙️ Installation
-
-**Prerequisites:** Python 3.10+, Git
+## ⚙️ Installation & Setup
 
 ```bash
-# Clone the repo
-git clone https://github.com/your-username/flight-price-prediction.git
-cd flight-price-prediction
+# 1. Clone & navigate
+git clone https://github.com/your-username/metro-traffic-ml.git
+cd metro-traffic-ml
 
-# Create and activate virtual environment
+# 2. Create virtual environment
 python -m venv venv
-source venv/bin/activate        # Mac/Linux
-venv\Scripts\activate           # Windows
+source venv/bin/activate  # Windows: venv\Scripts\activate
 
-# Install dependencies
+# 3. Install dependencies
 pip install -r requirements.txt
-playwright install chromium
+
+# 4. Download dataset
+python scripts/download_data.py
+
+# 5. Launch MLflow UI
+mlflow ui --port 5000
+
+# 6. Start API
+uvicorn app.main:app --reload --port 8000
 ```
 
 ---
 
-## 🚀 How to Run
+## 🗓️ 7-Week Roadmap
 
-> Run steps **in order.**
-
-### 1. Scrape flight data
-```bash
-python src/scraper.py
-```
-Saves raw data to `data/raw/flights_YYYYMMDD.csv`.
-
-### 2. Run EDA
-```bash
-jupyter notebook notebooks/01_EDA.ipynb
-```
-Explore and clean the data. Outputs `data/processed/flights_clean.csv`.
-
-### 3. Train the model
-```bash
-python src/train.py
-```
-Trains and compares models, logs all runs to MLflow, saves the best model to `api/best_model.pkl`.
-
-```bash
-mlflow ui   # View experiments at http://localhost:5000
-```
-
-### 4. Start the API
-```bash
-cd api/
-uvicorn main:app --reload
-```
-API runs at `http://localhost:8000` — interactive docs at `http://localhost:8000/docs`.
+| Week | Title |
+|------|-------|
+| 1 | Exploratory Data Analysis (EDA) |
+| 2 | Data Preprocessing & Feature Engineering |
+| 3 | Baseline Models & MLflow Setup |
+| 4 | Advanced Models & Hyperparameter Tuning |
+| 5 | Model Evaluation & Validation |
+| 6 | FastAPI Development & Model Serving |
+| 7 | Polish, Testing & Deployment Prep |
 
 ---
 
-## 📡 API Usage
+## 🏗️ Project Architecture
 
-**`POST /predict`**
-
-```json
-// Request
-{
-  "airline": "IndiGo",
-  "origin": "DEL",
-  "destination": "BOM",
-  "num_stops": 0,
-  "duration_hours": 2.25,
-  "days_to_departure": 14,
-  "flight_class": "Economy"
-}
-
-// Response
-{
-  "predicted_price": 4823.50,
-  "currency": "INR"
-}
+```
+Raw Data → EDA → Feature Engineering → MLflow Training → Model Registry → FastAPI
 ```
 
 ---
 
-## 📈 Model Performance
+## 📁 Repository Structure
 
-| Model | RMSE | R² Score |
-|---|---|---|
-| Linear Regression | 1842.3 | 0.71 |
-| Random Forest | 923.1 | 0.88 |
-| **XGBoost** | **712.4** | **0.93** |
-| LightGBM | 738.9 | 0.92 |
+```
+metro-traffic-ml/
+├── data/               # Raw and processed datasets
+├── notebooks/          # Weekly EDA and modeling notebooks
+├── src/                # Preprocessing, features, model logic
+├── app/                # FastAPI application
+├── scripts/            # Download and training scripts
+├── tests/              # Unit and API tests
+└── requirements.txt
+```
 
 ---
 
-## 📄 License
+## 🚀 How to Use
 
-MIT License — see [LICENSE](LICENSE) for details.
+```bash
+# Train models
+python scripts/run_training.py
+
+# Predict via API
+curl -X POST "http://localhost:8000/predict" \
+  -H "Content-Type: application/json" \
+  -d '{"temp": 288.28, "rain_1h": 0.0, "snow_1h": 0.0,
+       "clouds_all": 40, "weather_main": "Clouds",
+       "holiday": "None", "date_time": "2024-03-09 08:00:00"}'
+```
+
+---
+
+## 📄 Citation
+```
+Hogue, J. (2019). Metro Interstate Traffic Volume. UCI ML Repository. https://doi.org/10.24432/C5X60B
+```
