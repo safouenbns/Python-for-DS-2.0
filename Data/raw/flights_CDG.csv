@@ -1,0 +1,21 @@
+flight_number,company,departure_time,arrival_time,departure_date,return_date,flight_price,num_stops,origin,destination,destination_city,region,data_source,scraped_at
+7A110,Express Air Cargo,18:55,21:25,2026-03-12,2026-04-02,N/A,0,TUN,CDG,Paris,Western Europe,aviationstack,2026-03-12T22:52:26
+AF1185,Air France,17:15,19:55,2026-03-12,2026-04-02,N/A,0,TUN,CDG,Paris,Western Europe,aviationstack,2026-03-12T22:52:26
+KL2177,KLM,17:15,19:55,2026-03-12,2026-04-02,N/A,0,TUN,CDG,Paris,Western Europe,aviationstack,2026-03-12T22:52:26
+BJ520,Nouvelair Tunisie,16:00,18:35,2026-03-12,2026-04-02,N/A,0,TUN,CDG,Paris,Western Europe,aviationstack,2026-03-12T22:52:26
+AF1385,Air France,05:30,08:10,2026-03-12,2026-04-02,N/A,0,TUN,CDG,Paris,Western Europe,aviationstack,2026-03-12T22:52:26
+KQ3119,Kenya Airways,05:30,08:10,2026-03-12,2026-04-02,N/A,0,TUN,CDG,Paris,Western Europe,aviationstack,2026-03-12T22:52:26
+KL3562,KLM,05:30,08:10,2026-03-12,2026-04-02,N/A,0,TUN,CDG,Paris,Western Europe,aviationstack,2026-03-12T22:52:26
+DL8597,Delta Air Lines,05:30,08:10,2026-03-12,2026-04-02,N/A,0,TUN,CDG,Paris,Western Europe,aviationstack,2026-03-12T22:52:26
+7A110,Express Air Cargo,18:25,20:55,2026-03-11,2026-04-02,N/A,0,TUN,CDG,Paris,Western Europe,aviationstack,2026-03-12T22:52:26
+AF1185,Air France,17:15,19:55,2026-03-11,2026-04-02,N/A,0,TUN,CDG,Paris,Western Europe,aviationstack,2026-03-12T22:52:26
+QR3508,Qatar Airways,18:10,21:26,2026-04-26,2026-05-03,USD 303,0,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T22:52:48
+FR2300,Ryanair,15:00,19:11,2026-04-26,2026-05-03,USD 479,1,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T22:52:48
+QR6841,Qatar Airways,22:10,02:03,2026-04-11,2026-04-16,USD 238,1,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T22:52:48
+U27050,EasyJet,17:10,20:15,2026-03-26,2026-04-05,USD 469,0,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T22:52:48
+AF5515,Air France,17:40,21:15,2026-05-11,2026-05-18,USD 454,0,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T22:52:48
+EK1105,Emirates,09:40,12:55,2026-04-26,2026-05-03,USD 498,0,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T22:52:48
+FR125,Ryanair,09:10,12:16,2026-05-11,2026-05-16,USD 562,1,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T22:52:48
+BA919,British Airways,21:50,02:00,2026-04-02,2026-04-12,USD 532,0,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T22:52:48
+QR679,Qatar Airways,18:20,22:15,2026-04-26,2026-05-10,USD 436,2,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T22:52:48
+FR8876,Ryanair,17:00,20:18,2026-03-26,2026-04-05,USD 222,1,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T22:52:48

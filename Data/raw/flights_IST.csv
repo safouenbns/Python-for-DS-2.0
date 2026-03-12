@@ -1,0 +1,21 @@
+flight_number,company,departure_time,arrival_time,departure_date,return_date,flight_price,num_stops,origin,destination,destination_city,region,data_source,scraped_at
+TK6115,Turkish Airlines,04:20,08:55,2026-03-13,2026-04-02,N/A,0,TUN,IST,Istanbul,Turkey,aviationstack,2026-03-12T22:54:44
+TK6336,Turkish Airlines,00:50,05:25,2026-03-13,2026-04-02,N/A,0,TUN,IST,Istanbul,Turkey,aviationstack,2026-03-12T22:54:44
+TK664,Turkish Airlines,17:35,22:30,2026-03-12,2026-04-02,N/A,0,TUN,IST,Istanbul,Turkey,aviationstack,2026-03-12T22:54:44
+TK662,Turkish Airlines,11:00,15:55,2026-03-12,2026-04-02,N/A,0,TUN,IST,Istanbul,Turkey,aviationstack,2026-03-12T22:54:44
+BJ640,Nouvelair Tunisie,07:00,11:50,2026-03-12,2026-04-02,N/A,0,TUN,IST,Istanbul,Turkey,aviationstack,2026-03-12T22:54:44
+TU214,Tunisair,06:55,11:35,2026-03-12,2026-04-02,N/A,0,TUN,IST,Istanbul,Turkey,aviationstack,2026-03-12T22:54:44
+TK658,Turkish Airlines,23:35,04:20,2026-03-11,2026-04-02,N/A,0,TUN,IST,Istanbul,Turkey,aviationstack,2026-03-12T22:54:44
+TK664,Turkish Airlines,17:35,22:30,2026-03-11,2026-04-02,N/A,0,TUN,IST,Istanbul,Turkey,aviationstack,2026-03-12T22:54:44
+TK662,Turkish Airlines,11:00,15:55,2026-03-11,2026-04-02,N/A,0,TUN,IST,Istanbul,Turkey,aviationstack,2026-03-12T22:54:44
+TK6115,Turkish Airlines,02:25,07:00,2026-03-11,2026-04-02,N/A,0,TUN,IST,Istanbul,Turkey,aviationstack,2026-03-12T22:54:44
+PC2390,Pegasus Airlines,05:50,09:21,2026-04-02,2026-04-09,USD 180,0,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T22:54:57
+AT9049,Royal Air Maroc,05:50,10:07,2026-04-11,2026-04-18,USD 141,1,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T22:54:57
+PC5870,Pegasus Airlines,09:20,13:28,2026-04-02,2026-04-07,USD 243,0,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T22:54:57
+QR6448,Qatar Airways,14:30,18:29,2026-05-11,2026-05-25,USD 114,0,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T22:54:57
+VY6670,Vueling,11:40,15:27,2026-05-11,2026-05-18,USD 199,0,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T22:54:57
+LH3666,Lufthansa,19:20,23:47,2026-04-11,2026-04-21,USD 271,1,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T22:54:57
+KL706,KLM,09:40,13:35,2026-04-11,2026-04-16,USD 223,0,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T22:54:57
+EK2421,Emirates,10:00,14:09,2026-05-11,2026-05-18,USD 336,1,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T22:54:57
+FR1190,Ryanair,17:40,21:19,2026-04-02,2026-04-16,USD 302,0,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T22:54:57
+AZ3688,ITA Airways,13:10,17:01,2026-04-26,2026-05-06,USD 264,1,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T22:54:57

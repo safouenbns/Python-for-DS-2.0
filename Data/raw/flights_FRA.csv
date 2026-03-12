@@ -1,0 +1,21 @@
+flight_number,company,departure_time,arrival_time,departure_date,return_date,flight_price,num_stops,origin,destination,destination_city,region,data_source,scraped_at
+LH1327,Lufthansa,03:00,05:35,2026-03-13,2026-04-02,N/A,0,TUN,FRA,Frankfurt,Central Europe,aviationstack,2026-03-12T22:56:02
+AC9277,Air Canada,03:00,05:35,2026-03-13,2026-04-02,N/A,0,TUN,FRA,Frankfurt,Central Europe,aviationstack,2026-03-12T22:56:02
+GEC8301,Lufthansa Cargo,03:30,05:50,2026-03-12,2026-04-02,N/A,0,TUN,FRA,Frankfurt,Central Europe,aviationstack,2026-03-12T22:56:02
+LH1323,Lufthansa,12:45,15:20,2026-03-11,2026-04-02,N/A,0,TUN,FRA,Frankfurt,Central Europe,aviationstack,2026-03-12T22:56:02
+AC9534,Air Canada,12:45,15:20,2026-03-11,2026-04-02,N/A,0,TUN,FRA,Frankfurt,Central Europe,aviationstack,2026-03-12T22:56:02
+BJ246,Nouvelair Tunisie,08:00,10:35,2026-03-11,2026-04-02,N/A,0,TUN,FRA,Frankfurt,Central Europe,aviationstack,2026-03-12T22:56:02
+TU744,Tunisair,07:15,09:50,2026-03-11,2026-04-02,N/A,0,TUN,FRA,Frankfurt,Central Europe,aviationstack,2026-03-12T22:56:02
+MS470,EgyptAir,10:40,15:02,2026-03-26,2026-04-02,USD 354,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+U29948,EasyJet,16:40,20:44,2026-04-11,2026-04-16,USD 402,1,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+KL970,KLM,21:30,01:51,2026-04-11,2026-04-16,USD 286,1,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+MS2970,EgyptAir,11:40,14:42,2026-04-26,2026-05-01,USD 503,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+AF225,Air France,13:30,16:35,2026-04-26,2026-05-06,USD 314,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+QR1034,Qatar Airways,22:40,02:21,2026-04-02,2026-04-16,USD 241,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+MS8328,EgyptAir,12:40,15:58,2026-03-26,2026-04-05,USD 220,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+AF8585,Air France,22:40,02:17,2026-04-02,2026-04-12,USD 406,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+KL1379,KLM,17:00,20:57,2026-04-11,2026-04-21,USD 377,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+EK5307,Emirates,18:10,22:14,2026-05-11,2026-05-18,USD 481,1,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+W67752,Wizz Air,18:40,22:11,2026-05-11,2026-05-18,USD 356,2,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+QR9803,Qatar Airways,05:20,09:48,2026-04-11,2026-04-21,USD 336,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+FR2222,Ryanair,10:00,14:15,2026-03-26,2026-04-09,USD 421,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22

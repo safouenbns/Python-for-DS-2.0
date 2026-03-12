@@ -1,0 +1,21 @@
+flight_number,company,departure_time,arrival_time,departure_date,return_date,flight_price,num_stops,origin,destination,destination_city,region,data_source,scraped_at
+MS844,EgyptAir,11:35,15:40,2026-03-12,2026-04-02,N/A,0,TUN,CAI,Cairo,North Africa,aviationstack,2026-03-12T22:55:00
+LH7791,Lufthansa,17:50,21:11,2026-04-02,2026-04-12,USD 119,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+TU7785,Tunisair,14:20,17:09,2026-03-26,2026-04-05,USD 81,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+KL3728,KLM,05:30,08:03,2026-04-26,2026-05-01,USD 113,1,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+U29902,EasyJet,11:50,15:00,2026-04-02,2026-04-09,USD 200,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+KL4306,KLM,13:20,15:50,2026-04-26,2026-05-10,USD 144,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+FR475,Ryanair,16:10,19:24,2026-04-11,2026-04-21,USD 178,1,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+FR9662,Ryanair,14:10,17:39,2026-03-26,2026-04-09,USD 122,1,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+AT144,Royal Air Maroc,16:40,19:35,2026-04-11,2026-04-25,USD 221,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+TK7725,Turkish Airlines,21:30,00:39,2026-03-26,2026-04-09,USD 149,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+IB9204,Iberia,08:30,11:21,2026-04-11,2026-04-21,USD 211,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+TU7834,Tunisair,12:00,14:55,2026-05-11,2026-05-25,USD 98,1,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+W69440,Wizz Air,05:10,08:29,2026-04-26,2026-05-10,USD 152,1,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+FR4271,Ryanair,21:30,00:02,2026-03-26,2026-04-09,USD 144,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+PC9853,Pegasus Airlines,06:50,09:55,2026-03-26,2026-04-09,USD 172,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+U22660,EasyJet,12:50,15:30,2026-04-11,2026-04-25,USD 80,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+FR1937,Ryanair,06:20,09:10,2026-05-11,2026-05-18,USD 117,1,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+ME3220,Middle East Airlines,22:30,01:17,2026-04-02,2026-04-16,USD 141,1,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+ME667,Middle East Airlines,21:20,00:13,2026-04-11,2026-04-18,USD 91,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+QR2540,Qatar Airways,05:50,08:42,2026-04-02,2026-04-16,USD 219,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32

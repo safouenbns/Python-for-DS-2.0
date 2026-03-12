@@ -1,0 +1,21 @@
+flight_number,company,departure_time,arrival_time,departure_date,return_date,flight_price,num_stops,origin,destination,destination_city,region,data_source,scraped_at
+AZ867,ITA Airways,19:00,20:25,2026-03-12,2026-04-02,N/A,0,TUN,FCO,Rome,Southern Europe,aviationstack,2026-03-12T22:53:42
+AZ863,ITA Airways,11:25,12:50,2026-03-12,2026-04-02,N/A,0,TUN,FCO,Rome,Southern Europe,aviationstack,2026-03-12T22:53:42
+UA7778,United Airlines,11:25,12:50,2026-03-12,2026-04-02,N/A,0,TUN,FCO,Rome,Southern Europe,aviationstack,2026-03-12T22:53:42
+TU752,Tunisair,12:35,14:00,2026-03-11,2026-04-02,N/A,0,TUN,FCO,Rome,Southern Europe,aviationstack,2026-03-12T22:53:42
+AZ863,ITA Airways,11:25,12:50,2026-03-11,2026-04-02,N/A,0,TUN,FCO,Rome,Southern Europe,aviationstack,2026-03-12T22:53:42
+UA7778,United Airlines,11:25,12:50,2026-03-11,2026-04-02,N/A,0,TUN,FCO,Rome,Southern Europe,aviationstack,2026-03-12T22:53:42
+131,Fleet Air International,09:30,11:10,2026-03-11,2026-04-02,N/A,0,TUN,FCO,Rome,Southern Europe,aviationstack,2026-03-12T22:53:42
+LH1531,Lufthansa,18:30,20:33,2026-05-11,2026-05-16,USD 376,2,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+W67381,Wizz Air,16:40,19:22,2026-04-02,2026-04-07,USD 255,0,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+PC2622,Pegasus Airlines,18:40,20:41,2026-03-26,2026-04-05,USD 377,1,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+BA4236,British Airways,12:10,14:15,2026-04-26,2026-05-03,USD 204,1,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+TK9134,Turkish Airlines,05:00,07:44,2026-05-11,2026-05-21,USD 193,0,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+U23770,EasyJet,11:40,14:01,2026-03-26,2026-04-02,USD 412,0,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+AZ7205,ITA Airways,05:00,08:13,2026-03-26,2026-04-09,USD 300,2,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+PC2049,Pegasus Airlines,16:40,19:30,2026-04-11,2026-04-18,USD 340,0,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+W6285,Wizz Air,09:00,11:08,2026-03-26,2026-03-31,USD 372,1,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+ME5732,Middle East Airlines,07:20,09:46,2026-04-11,2026-04-25,USD 333,0,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+VY8509,Vueling,10:30,13:48,2026-04-02,2026-04-12,USD 377,0,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+AF1386,Air France,08:00,11:27,2026-03-26,2026-04-09,USD 287,1,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+LH4978,Lufthansa,12:10,14:44,2026-04-11,2026-04-16,USD 344,0,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04

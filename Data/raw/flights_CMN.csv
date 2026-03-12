@@ -1,0 +1,21 @@
+flight_number,company,departure_time,arrival_time,departure_date,return_date,flight_price,num_stops,origin,destination,destination_city,region,data_source,scraped_at
+TU705,Tunisair,22:25,00:10,2026-03-12,2026-04-02,N/A,0,TUN,CMN,Casablanca,North Africa,aviationstack,2026-03-12T22:55:34
+AT573,Royal Air Maroc,18:20,20:30,2026-03-12,2026-04-02,N/A,0,TUN,CMN,Casablanca,North Africa,aviationstack,2026-03-12T22:55:34
+AT571,Royal Air Maroc,11:50,14:00,2026-03-12,2026-04-02,N/A,0,TUN,CMN,Casablanca,North Africa,aviationstack,2026-03-12T22:55:34
+AT573,Royal Air Maroc,18:20,20:30,2026-03-11,2026-04-02,N/A,0,TUN,CMN,Casablanca,North Africa,aviationstack,2026-03-12T22:55:34
+AT571,Royal Air Maroc,11:50,14:00,2026-03-11,2026-04-02,N/A,0,TUN,CMN,Casablanca,North Africa,aviationstack,2026-03-12T22:55:34
+BA7450,British Airways,08:00,11:33,2026-04-11,2026-04-21,USD 232,1,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+TU2939,Tunisair,21:30,00:58,2026-05-11,2026-05-21,USD 153,1,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+VY3238,Vueling,16:30,20:00,2026-05-11,2026-05-21,USD 131,1,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+TU5818,Tunisair,16:20,19:25,2026-05-11,2026-05-21,USD 119,2,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+ME1462,Middle East Airlines,10:50,14:37,2026-03-26,2026-04-09,USD 126,0,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+IB823,Iberia,09:40,12:25,2026-04-26,2026-05-01,USD 128,1,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+AF4898,Air France,21:40,00:10,2026-04-02,2026-04-07,USD 161,2,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+AT7861,Royal Air Maroc,12:10,15:14,2026-05-11,2026-05-25,USD 242,0,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+AT2085,Royal Air Maroc,16:10,19:49,2026-04-11,2026-04-18,USD 195,1,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+U21535,EasyJet,09:50,12:46,2026-05-11,2026-05-21,USD 117,1,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+AF3127,Air France,20:20,23:24,2026-04-26,2026-05-10,USD 223,0,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+FR4685,Ryanair,10:40,14:18,2026-04-02,2026-04-16,USD 178,0,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+QR8967,Qatar Airways,10:40,13:12,2026-03-26,2026-04-02,USD 116,0,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+U22546,EasyJet,05:20,09:14,2026-05-11,2026-05-18,USD 126,1,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+ME263,Middle East Airlines,13:10,15:42,2026-04-02,2026-04-09,USD 97,0,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59

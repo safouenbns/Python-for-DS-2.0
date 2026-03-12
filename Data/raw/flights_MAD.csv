@@ -1,0 +1,21 @@
+flight_number,company,departure_time,arrival_time,departure_date,return_date,flight_price,num_stops,origin,destination,destination_city,region,data_source,scraped_at
+TU606,Tunisair,15:10,17:25,2026-03-11,2026-04-02,N/A,0,TUN,MAD,Madrid,Southern Europe,aviationstack,2026-03-12T22:56:23
+AZ5290,ITA Airways,07:30,10:57,2026-04-11,2026-04-25,USD 220,1,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+W67611,Wizz Air,07:20,10:36,2026-05-11,2026-05-25,USD 218,1,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+VY3058,Vueling,12:50,16:58,2026-03-26,2026-03-31,USD 145,2,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+LH6968,Lufthansa,09:50,12:54,2026-03-26,2026-03-31,USD 355,0,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+FR2050,Ryanair,14:40,18:07,2026-03-26,2026-04-09,USD 283,1,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+PC6567,Pegasus Airlines,21:20,00:46,2026-04-02,2026-04-07,USD 428,0,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+VY9840,Vueling,16:00,19:28,2026-04-02,2026-04-09,USD 270,0,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+MS3170,EgyptAir,05:30,08:56,2026-04-11,2026-04-21,USD 164,1,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+LH3295,Lufthansa,06:20,09:49,2026-03-26,2026-03-31,USD 179,1,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+TK4235,Turkish Airlines,19:20,23:40,2026-04-02,2026-04-16,USD 235,0,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+ME8881,Middle East Airlines,07:30,11:40,2026-03-26,2026-04-02,USD 285,0,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+BA8709,British Airways,21:40,02:02,2026-03-26,2026-04-02,USD 231,0,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+BA2661,British Airways,11:20,14:55,2026-05-11,2026-05-25,USD 282,1,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+MS7234,EgyptAir,19:10,23:00,2026-04-26,2026-05-01,USD 177,1,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+AZ6742,ITA Airways,22:50,02:19,2026-05-11,2026-05-25,USD 288,0,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+VY5008,Vueling,12:40,16:32,2026-03-26,2026-03-31,USD 280,1,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+QR4794,Qatar Airways,14:10,17:15,2026-04-11,2026-04-18,USD 292,0,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+TU7703,Tunisair,21:00,01:27,2026-04-02,2026-04-07,USD 216,0,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+AZ6254,ITA Airways,13:10,16:10,2026-04-11,2026-04-18,USD 325,2,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56

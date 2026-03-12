@@ -1,0 +1,21 @@
+flight_number,company,departure_time,arrival_time,departure_date,return_date,flight_price,num_stops,origin,destination,destination_city,region,data_source,scraped_at
+W63450,Wizz Air,22:40,02:59,2026-05-11,2026-05-25,USD 549,1,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+IB4058,Iberia,14:30,18:19,2026-04-11,2026-04-25,USD 323,1,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+VY605,Vueling,06:30,10:12,2026-04-02,2026-04-09,USD 487,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+LH133,Lufthansa,19:20,00:13,2026-04-02,2026-04-09,USD 325,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+MS8330,EgyptAir,13:30,17:45,2026-03-26,2026-04-02,USD 406,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+LH6043,Lufthansa,19:00,23:42,2026-03-26,2026-04-09,USD 365,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+U29923,EasyJet,19:30,00:27,2026-04-26,2026-05-03,USD 562,1,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+U28484,EasyJet,12:20,15:50,2026-04-11,2026-04-21,USD 260,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+MS5994,EgyptAir,18:40,23:16,2026-04-26,2026-05-01,USD 373,1,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+MS5853,EgyptAir,13:40,18:14,2026-05-11,2026-05-25,USD 499,1,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+FR4019,Ryanair,14:40,18:23,2026-04-11,2026-04-21,USD 259,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+AZ3597,ITA Airways,19:30,23:51,2026-03-26,2026-03-31,USD 502,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+PC9414,Pegasus Airlines,13:10,16:52,2026-03-26,2026-04-02,USD 447,1,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+AT9356,Royal Air Maroc,16:20,21:19,2026-04-26,2026-05-06,USD 527,1,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+QR3535,Qatar Airways,09:00,13:41,2026-04-02,2026-04-07,USD 372,1,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+QR4347,Qatar Airways,11:50,16:29,2026-04-26,2026-05-06,USD 280,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+U29997,EasyJet,22:20,01:52,2026-03-26,2026-04-09,USD 520,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+AZ4760,ITA Airways,18:40,22:10,2026-04-26,2026-05-01,USD 468,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+KL8144,KLM,06:50,11:13,2026-04-26,2026-05-01,USD 539,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+BA8304,British Airways,09:30,13:44,2026-04-26,2026-05-10,USD 272,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39

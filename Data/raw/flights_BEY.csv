@@ -1,0 +1,21 @@
+flight_number,company,departure_time,arrival_time,departure_date,return_date,flight_price,num_stops,origin,destination,destination_city,region,data_source,scraped_at
+TU9139,Tunisair,16:20,20:26,2026-04-02,2026-04-12,USD 142,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+QR7917,Qatar Airways,08:30,12:00,2026-04-02,2026-04-09,USD 268,2,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+IB7413,Iberia,16:50,21:28,2026-04-02,2026-04-12,USD 348,1,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+QR2701,Qatar Airways,16:10,20:36,2026-04-11,2026-04-21,USD 307,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+LH880,Lufthansa,21:20,00:51,2026-05-11,2026-05-18,USD 304,1,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+QR3861,Qatar Airways,18:40,23:10,2026-04-02,2026-04-09,USD 389,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+KL1116,KLM,20:20,23:52,2026-04-11,2026-04-16,USD 389,2,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+QR8898,Qatar Airways,06:20,10:38,2026-03-26,2026-04-02,USD 201,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+PC8968,Pegasus Airlines,21:10,00:58,2026-03-26,2026-04-09,USD 224,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+W64571,Wizz Air,18:10,22:02,2026-03-26,2026-04-05,USD 340,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+PC2856,Pegasus Airlines,19:30,00:10,2026-04-26,2026-05-10,USD 325,1,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+QR3691,Qatar Airways,22:50,03:45,2026-05-11,2026-05-25,USD 161,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+U27334,EasyJet,14:20,18:41,2026-04-02,2026-04-07,USD 329,1,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+AT5671,Royal Air Maroc,15:40,20:32,2026-04-11,2026-04-25,USD 346,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+AT8013,Royal Air Maroc,14:20,19:05,2026-04-11,2026-04-16,USD 317,1,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+AF6843,Air France,20:00,23:31,2026-04-11,2026-04-25,USD 166,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+MS1624,EgyptAir,21:40,02:07,2026-04-26,2026-05-03,USD 261,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+EK2882,Emirates,22:20,02:19,2026-04-02,2026-04-09,USD 273,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+VY3429,Vueling,12:50,16:51,2026-05-11,2026-05-18,USD 183,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+FR8868,Ryanair,17:50,21:28,2026-04-11,2026-04-16,USD 250,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
