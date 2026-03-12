@@ -1,0 +1,416 @@
+flight_number,company,departure_time,arrival_time,departure_date,return_date,flight_price,num_stops,origin,destination,destination_city,region,data_source,scraped_at
+LH4872,Lufthansa,22.00,2:26,2026-06-10,2026-06-24,USD 489,1,TUN,LHR, London ,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+TK4235,Turkish Airlines,19:20,11:40 PM,2026-04-02,16/04/2026,USD235,N/A,  TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+  IB2636,,13:35:00,16:00:00,26/03/2026,2026-04-09,USD 456,,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+PC1375  ,Pegasus Airlines,07:30,,2026-06-10,2026-06-20,USD 178,0,TUN,MAD,Madrid,SOUTHERN EUROPE,synthetic_placeholder,2026-03-12T00:00:00
+AT3726,ROYAL AIR MAROC,,23:25,"Mar 26, 2026",2026-04-02,223 USD,2,  TUN,CMN,Casablanca,nORTH aFRICA,synthetic_placeholder,2026-03-12T00:00:00
+IB9677,Iberia Airlines,22.05,02:15,2026-03-26,2026-04-05,571 USD,1,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+MS2970,EgyptAir,11:40,14.42,2026/04/26,01-05-2026,USD503,0,  TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+QR3508  ,Qatar airways,18:10:00,,2026-04-26,2026-05-03,USD 303,0,TUN,CDG,Paris,western europe,synthetic_placeholder,2026-03-12T22:52:48
+IB4058,Iberia,14:30:00,6:19 PM,2026-04-11,2026/04/25,,1,TUN,LHR,London  ,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+BJ4078,Nouvelair,5:30 PM,22:24:00,2026-03-26,2026-04-05,USD 285,1,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+ BA8067 ,BRITISH AIRWAYS,,19:06,2026-04-11,2026-04-16,USD 135,2,  TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+LH4978,LH,12:10,14.44,11/04/2026,16-04-2026,,0,TUN,FCO,rOME,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+DL8597,Delta Air Lines,5:30,8:10 AM,2026-03-12,02/04/2026,,0, TUN ,CDG,paris,Western Europe,aviationstack,12/03/2026 22:52
+VY3429,VUELING,12:50,4:51 PM,2026-05-11,"May 18, 2026",USD 183,0,tun,BEY,beirut,Middle East,synthetic_placeholder,unknown
+TK5170,Turkish Airlines,12:35,16.29,2026-04-26,2026-05-06,USD 403,0,TUN  ,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T00:00:00
+PC4673,Pegasus Air,07.50,2:52 PM,2026-04-02,04/07/2026,242,1,TUN,DXB,Dubai,Middle East,synthetic_placeholder,N/A
+AF8435,,14:10,17:22,2026-05-11,2026-05-21,USD 234,1,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+LH6968,,09:50:00,12:54,2026-03-26,31/03/2026,USD 9999,0,TUN,MAD,mADRID,Southern Europe,synthetic_placeholder,1773356216
+QR6841,Qatar Air,22.10,02.03,2026-04-11,2026-04-16,USD 238,1,TUN,CDG,Paris,WESTERN EUROPE,synthetic_placeholder,2026-03-12T22:52:48
+PC8968,Pegasus Airlines,21.10,00:58:00,2026/03/26,2026-04-09,USD 224,0,TUN,BEY, Beirut ,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+MS2563,Egypt Air,14:20,18:55,2026-03-26,2026-04-09,USD 574,,TUN,LHR,London,Western  Europe,synthetic_placeholder,2026-03-12 00:00:00
+AZ4760  ,ITA Airways,18:40,10:10 PM,2026-04-26,"May 01, 2026",USD 468,0,TUN,LHR,London,Western Europe,synthetic_placeholder,unknown
+ME8747,Middle East Airlines,07:00,10:23:00,05/11/2026,2026-05-16,USD 271,2,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T00:00:00
+PC2049  ,PEGASUS,16.40,19:30:00,2026-04-11,2026-04-18,USD 340,0,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+BJ246,NOUVELAIR,8:00,10.35,2026-03-11,02/04/2026,,0,TUN,FRA,Frankfurt,Central Europe,aviationstack,2026-03-12T22:56:02
+QR2607,Qatar Airways,18.40,23:31,"Jun 10, 2026",17-06-2026,USD201,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T00:00:00
+FR8868,Ryanair,17:50:00,21:28,2026-04-11,16/04/2026,,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,1773356250
+KL9047,KLM Royal Dutch  ,14:30,18.16,2026-03-26,2026-04-05,USD 201,1,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+AF9519,AIR FRANCE,17:55,20:59,2026-03-26,2026-04-05,USD 425,1,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+ME2002,MIDDLE EAST AIRLINES,18:05,21.47,2026-05-26,2026-06-05,USD -50,2,tun,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+LH5336,Lufthansa,19.10,2:27,2026-04-02,07-04-2026,USD 352,1, tun ,DXB,dubai,Middle East,synthetic_placeholder,N/A
+AT3025,Royal  Air  Maroc,22:25,02.49,2026-05-26,2026/06/09,€175,2,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T00:00:00
+PC2390,PEGASUS,,09.21,02-04-2026,2026-04-09,180 USD,0,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T22:54:57
+EK1105,Emirates,9:40,12.55,2026-04-26,2026-05-03,USD 498,0,TUN,CDG,Paris, Western Europe ,synthetic_placeholder,2026-03-12T22:52:48
+TK9505,,,2:08 PM,2026/03/26,2026-04-05,$221,1,tun,IST,Istanbul,Turkey,synthetic_placeholder,1773273600
+EK1334,EMIRATES,,12.01,2026-04-02,2026/04/07,$223,1,TUN,CAI,Cairo,,synthetic_placeholder,03-12-2026
+IB4937  ,Iberia,8:15 AM,2:30 PM,10-06-2026,"Jun 24, 2026",339,0,TUN,DXB,DUBAI,Middle East,synthetic_placeholder,2026-03-12 00:00:00
+AC9277,Air Canada,03:00:00,5:35,2026-03-13,02-04-2026,,0,TUN,FRA,Frankfurt,Central Europe,aviationstack,unknown
+VY9107,VUELING,10:10:00,17:13:00,2026-04-26,"May 10, 2026",$170,0,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T22:54:41
+ME9076,Middle East Airlines,19:45,22:58:00,2026-05-26,05-06-2026,USD 415,1,TUN,FCO,Rome,,synthetic_placeholder,2026-03-12T00:00:00
+  TU6008,Tunisair,12.45,15:52:00,05/11/2026,2026-05-21,USD 272,0,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+KL2735  ,KLM,7:20 AM,13:10,26/03/2026,02/04/2026,,0,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T22:54:41
+ME7272,Middle East Airlines,14:55:00,18:31,2026-03-26,2026-04-09,USD 191,0,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T00:00:00
+AT6118,Royal Air Maroc,19:30,23.30,26-04-2026,2026-05-10,306,1,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+QR5049,Qatar Airways,16:45,20:11,2026-03-26,2026-04-09,USD 391,0,TUN,MAD, mADRID ,Southern Europe,synthetic_placeholder,03-12-2026
+MS8328,EgyptAir,12:40 PM,15.58,2026-03-26,2026-04-05,,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+AF9455,Air France,13:50,16:49,2026-05-11,2026-05-18,€206,1,TUN,CAI,  Cairo,North Africa,synthetic_placeholder,1773273600
+IB2710,,12:10 PM,16.23,2026-06-10,24-06-2026,283,0,TUN,IST,iSTANBUL,Turkey,synthetic_placeholder,2026-03-12T00:00:00
+EK748,Emirates,14:55:00,23:30:00,2026-03-12,02-04-2026,,0,TUN,DXB,Dubai,Middle East,aviationstack,2026-03-12T22:54:07
+AZ9868,ITA Airways,10:25,13:23,2026-04-26,2026-05-06,USD 192,2,TUN,CMN,casablanca,North Africa,synthetic_placeholder,1773273600
+AZ7205,ITA airways,5:00 AM,08.13,2026-03-26,2026-03-24,€300,2,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+KL3562  ,KLM,5:30,8:10,12/03/2026,04/02/2026,,0,TUN,CDG,Paris,western europe,aviationstack,03-12-2026
+AF1185,Air France,17:15,7:55 PM,2026-03-12,2026-04-02,,0,TUN,CDG,pARIS,Western Europe,aviationstack,2026-03-12T22:52:26
+EK3659,Emirates,20:45:00,12:51 AM,2026/04/26,2026-05-01,USD 265,1,TUN,BEY,Beirut,,synthetic_placeholder,2026-03-12T00:00:00
+AC9534  , Air Canada ,12:45,,2026-03-11,2026-04-02,,0,  TUN,FRA,Frankfurt  ,Central Europe,aviationstack,2026-03-12T22:56:02
+VY2173,vueling,14:15,,"Mar 26, 2026",2026-04-02,USD 284,1,TUN,MAD,Madrid,SOUTHERN EUROPE,synthetic_placeholder,2026-03-12T00:00:00
+EK4812,Emirates,13.35,17:27:00,2026-04-02,2026-04-16,,,TUN,BEY,Beirut,Middle East,synthetic_placeholder,1773273600
+ AT7861 ,Royal Air Maroc,12.10,15:14,2026-05-11,2026-05-25,USD242,0,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+VY9273,Vueling,16.15,20.16,2026-04-11,2026-04-16,€527,0,TUN  ,CDG,Paris,Western Europe  ,synthetic_placeholder,2026-03-12T00:00:00
+IB4166,Iberia,06.10,09.53,2026-04-26,2026-05-01,USD528,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+PC2856,Pegasus Airlines,19:30,0:10,2026-04-26,05/10/2026,usd 325,1,TUN,BEY,Beirut  ,Middle East,synthetic_placeholder,N/A
+BA4680,BRITISH AIRWAYS,5:00,,04/02/2026,2026-04-09,USD 359,0,TUN,DXB,Dubai, Middle East ,synthetic_placeholder,2026-03-12T22:54:41
+AZ6254,ita airways,13:10,16:10,2026-04-11,18-04-2026,USD 325,2,TUN  ,MAD,madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+AT571,Royal Air Maroc,11.50,14:00,2026/03/11,04/02/2026,,0,TUN,CMN,Casablanca,North Africa,aviationstack,2026-03-12T22:55:34
+N/A,,09:50:00,12:46,2026-05-11,"May 21, 2026",$117,1,TUN,CMN,Casablanca,North Africa  ,synthetic_placeholder,N/A
+KL1116,KLM,20:20:00,,2026/04/11,2026/04/16,USD 389,2,tun,BEY,Beirut  ,Middle East,synthetic_placeholder,03-12-2026
+PC2622,Pegasus Airlines,6:40 PM,20:41,2026-03-26,2026-04-05,377,1,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+ U23770 ,easyJet,,14:01:00,2026-03-26,2026-04-02,USD412,0,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,1773356044
+U29923, EasyJet ,7:30 PM,00:27,2026-04-26,03/05/2026,USD 562,1,TUN,LHR,London,Western  Europe,synthetic_placeholder,12/03/2026 22:53
+UA7778,United Airlines,11.25,12:50,2026-03-11,02/04/2026,,-1,TUN,FCO,Rome,Southern Europe,aviationstack,2026-03-12T22:53:42
+  AF3127,Air France,20:20,11:24 PM,2026-04-26,2026-05-10,223,0,TUN,CMN, CASABLANCA ,North Africa,synthetic_placeholder,1773356159
+AF1385,Air France,05:30:00,08.10,12-03-2026,02/04/2026,,0,TUN,CDG,Paris,Western Europe,aviationstack,unknown
+KL7751,,6:15 PM,9:53 PM,2026-04-02,2026-04-16,$362,0,TUN  ,BEY,bEIRUT, Middle East ,synthetic_placeholder,2026-03-12T00:00:00
+BA3966,British Airways,5:10 AM,08.30,2026-06-10,2026-06-17,USD 174,0,TUN,CAI,Cairo,,synthetic_placeholder,2026-03-12T00:00:00
+n/a,Royal  Air  Maroc,11:50 AM,2:00 PM,12/03/2026,2026-04-02,,0,TUN,CMN,Casablanca,North Africa,aviationstack,2026-03-12T22:55:34
+AT9186,Royal Air Maroc,19:40,2:34,2026-04-11,2026-04-18,USD390,1,  TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T00:00:00
+KQ3119,Kenya Airways,05:30,08:10:00,03/12/2026,2026-04-02,,,TUN,CDG,Paris,WESTERN EUROPE,aviationstack,2026-03-12T22:52:26
+VY5008  ,VUELING,,16:32:00,2026-03-26,2026/03/31,USD 0,1,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,1773356216
+FR6966,Ryanair,,21:38,05/11/2026,2026-05-18,USD604,2,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+MS844,,11:35,15.40,12/03/2026,2026-04-02,,0,TUN,CAI,Cairo,North Africa,aviationstack,2026-03-12T22:55:00
+DL8597,Delta Air Lines,5:30,8:10 AM,2026-03-12,02/04/2026,,0,TUN,CDG,Paris,Western Europe,aviationstack,2026-03-12T22:52:26
+VY605,Vueling,6:30,10.12,2026-04-02,2026-04-09,usd 487,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+W61021,WizzAir,,4:12,2026-03-26,2026-03-22,USD 299,0,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T22:54:41
+AT8937,Royal Air Maroc,07.20,11:19:00,2026-05-26,2026-06-02,usd 343,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T00:00:00
+  W63450,Wizz Air,22:40,2:59,2026-05-11,05/25/2026,USD 549,1,TUN,LHR,London  ,Western Europe  ,synthetic_placeholder,2026-03-12 22:53:39
+AF810,Air France,4:40 PM,9:03 PM,2026-04-26,2026-05-10,USD443,0,TUN,LHR,lONDON,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+GEC8301,  Lufthansa Cargo,03.30,5:50,"Mar 12, 2026",02/04/2026,,0,TUN,FRA,Frankfurt,Central Europe,aviationstack,03-12-2026
+AF5515,Air France,17:40,21:15,2026/05/11,2026-05-18,,0, TUN ,CDG,Paris  ,Western Europe,synthetic_placeholder,2026-03-12T22:52:48
+W69690,Wizz Air,10:35,14:21:00,2026-05-11,2026-05-16,USD 464,0,TUN,CDG,Paris,,synthetic_placeholder,2026-03-12 00:00:00
+TU7785,Tunisair,2:20 PM,5:09 PM,26/03/2026,05-04-2026,€81,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,12/03/2026 22:55
+TU7853,Tunisair,12:30 PM,16.32,2026/03/26,2026-04-05,usd 358,1,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T00:00:00
+FR4271,Ryanair,21:30:00,00.02,2026-03-26,09/04/2026,144 USD,0,TUN,CAI,Cairo, North Africa ,synthetic_placeholder,03-12-2026
+KL7073,KLM,19:00,01.21,2026-04-02,2026-04-09,USD 293,1,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T22:54:41
+AT5096,,6:10 PM,01:21:00,2026-04-26,2026-05-01,USD 347,,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T22:54:41
+W6285,WizzAir,09.00,11.08,2026-03-26,"Mar 31, 2026",372,1,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12 22:54:04
+QR8640,Qatar airways,19:20,11:27 PM,2026-05-26,2026-06-09,503 USD,1,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T00:00:00
+FR8726,Ryanair,7:20 AM,14.31,02-04-2026,09/04/2026,USD 203,1,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T00:00:00
+MS7884,EGYPTAIR,14:15:00,18:57,"Mar 26, 2026",2026-04-02,usd 196,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T00:00:00
+AF8585,Air France,10:40 PM,02:17,02-04-2026,2026-04-12,USD 406,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+ME8545,MIDDLE EAST AIRLINES,21:35,1:46 AM,2026-04-26,2026-05-03,USD 288,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T00:00:00
+BJ1861,Nouvelair Tunisie,06.20,12:49,11/04/2026,2026-04-16,USD 378,0,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T00:00:00
+LH7589,LH,12:20 PM,15:00:00,2026-06-10,2026-06-20,USD 147,1,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+IB444,Iberia,7:40 PM,11:20 PM,2026-05-26,2026-06-05,,0,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T00:00:00
+KL6329,KLM,6:45 AM,10:58,2026-04-11,2026-04-18,,1,tun  ,BEY,Beirut,Middle East,synthetic_placeholder,12/03/2026 00:00
+VY8509,Vueling,10:30 AM,13:48:00,2026-04-02,12-04-2026,$377,0,  TUN,FCO,Rome,  Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+TK6582,turkish airlines,17:20,22:57,2026/06/10,2026-06-20,USD 294,1,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T00:00:00
+ ME5732 ,middle east airlines,7:20,,2026-04-11,2026/04/25,USD 333,0,TUN,FCO, Rome ,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+7A110,  Express Air Cargo,18:25,8:55 PM,"Mar 11, 2026",2026-04-02,,0,TUN,CDG,Paris,Western Europe,aviationstack,2026-03-12T22:52:26
+BJ9864,NouvelAir,22:15,,2026-04-02,2026/04/07,USD 270,1,TUN  ,FCO,Rome,,synthetic_placeholder,2026-03-12T00:00:00
+KL1379,KLM,17.00,20:57,2026-04-11,2026/04/21,377 USD,0,TUN,FRA,Frankfurt,,synthetic_placeholder,N/A
+QR9803,Qatar Airways,5:20,9:48 AM,2026-04-11,2026-04-21,USD336,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+  VY6722,Vueling,22.00,01:40:00,26/05/2026,2026-06-09,€337,0,TUN,FRA,Frankfurt,central europe,synthetic_placeholder,2026-03-12T00:00:00
+BJ4029,Nouvelair Tunisie,8:15 AM,12:11 PM,2026-05-11,16-05-2026,USD 199,,TUN,IST,  Istanbul,Turkey,synthetic_placeholder,2026-03-12T00:00:00
+W67752,Wizz Air,18.40,,2026-05-11,"May 18, 2026",USD 356,2,TUN,FRA,Frankfurt,  Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+FR475,ryanair,16:10,19:24,2026-04-11,04/21/2026,USD 178,1,tun,CAI,Cairo,North Africa,synthetic_placeholder,1773356132
+AZ2606,ITA Airways,8:30,12:56:00,2026-06-10,2026-06-24,USD 562,1, TUN ,CDG,pARIS,  Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+TU148,Tunis Air,14:55,23:30:00,2026-03-11,2026-04-02,,0,TUN,DXB,Dubai,Middle East,aviationstack,2026-03-12T22:54:07
+BA4442,British Airways,09.30,14:18:00,26/04/2026,2026-05-01,263 USD,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+ MS3170 ,Egypt  Air  ,05:30,08.56,2026-04-11,04/21/2026,USD 164,1,TUN,MAD,madrid,,synthetic_placeholder,2026-03-12 22:56:56
+LH7156,Lufthansa,2:00 PM,5:34 PM,26/04/2026,05/03/2026,USD 226,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+TU2373,Tunisair,15.10,8:56 PM,04/11/2026,04/16/2026,USD 324,1,TUN,DXB,Dubai,,synthetic_placeholder,N/A
+TK6336,Turkish  Airlines,00:50,05:25,13/03/2026,2026-04-02,,0,TUN,IST,Istanbul,Turkey,aviationstack,2026-03-12T22:54:44
+FR9662,Ryanair,14.10,5:39 PM,"Mar 26, 2026",2026-04-09,USD 0,1,TUN,CAI,Cairo,,synthetic_placeholder,2026-03-12T22:55:32
+ W64576 ,wizz air,14:25:00,18:42,2026-03-26,2026-04-02,USD 239,1,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T00:00:00
+N/A,Pegasus Airlines,09:20:00,13.28,"Apr 02, 2026",07/04/2026,USD 243,0,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T22:54:57
+  TK7210,Turkish Airlines,12:50,16:51:00,11-05-2026,2026-05-16,USD 291,1,TUN,MAD,mADRID,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+lh1327,KLM,09:40:00,13:35,2026-04-11,2026-04-16,USD 223,0,tun,IST,Istanbul,Turkey,synthetic_placeholder,1773356097
+QR1392,  QatarAirways,12:25 PM,4:50 PM,2026-04-02,04/12/2026,USD 279,0,TUN,IST,istanbul,Turkey,synthetic_placeholder,2026-03-12T00:00:00
+TK6115,turkish airlines,02.25,7:00,2026-03-11,2026/04/02,,0,tun,IST,Istanbul,,aviationstack,2026-03-12T22:54:44
+TU258,Tunis  Air,13.10,17:16:00,11/04/2026,2026-04-18,usd 507,0,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+QR3691,Qatar Airways,,3:45 AM,11/05/2026,2026-05-25,USD161,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12 22:57:30
+EK8552,Emirates  ,06:50:00,,"Jun 10, 2026",06/20/2026,USD 345,2,TUN,DXB,Dubai,  Middle East,synthetic_placeholder,2026-03-12T00:00:00
+ME9532  ,MIDDLE EAST AIRLINES,11:30 AM,15:05:00,2026-04-26,2026-05-01,USD 489,,TUN,MAD,mADRID,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+PC5870,Pegasus Airlines,09:20:00,13.28,"Apr 02, 2026",07/04/2026,USD 243,0,TUN,IST,Istanbul,  Turkey,synthetic_placeholder,2026-03-12 22:54:57
+  W68479,Wizz Air,18.25,23:00,2026-03-26,2026-03-31,usd 307,1,TUN,BEY,  bEIRUT,  Middle East,synthetic_placeholder,2026-03-12T00:00:00
+AT8013,Royal Air Maroc  ,14:20:00,19:05,2026-04-11,2026-04-16,USD 317,1,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+U22862,Easy Jet,09.50,1:17 PM,2026-05-26,2026-06-05,USD 231,0,TUN,IST,iSTANBUL,,synthetic_placeholder,2026-03-12T00:00:00
+FR2222,Ryanair,10:00 AM,14:15,03/26/2026,2026-04-09,,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,1773356182
+W61269,wizz air,10:25,13.26,2026-04-26,2026-05-06,172 USD,2,TUN,CMN,Casablanca,,synthetic_placeholder,2026-03-12T00:00:00
+TK5780,,05.50,11:27,2026-05-11,2026-05-18,usd 365,0,TUN,DXB,Dubai, Middle East ,synthetic_placeholder,2026-03-12T22:54:41
+  ME1980,Middle East Airlines,13:50,17.43,26-03-2026,04/02/2026,354,0,tun,IST,iSTANBUL,Turkey,synthetic_placeholder,2026-03-12T00:00:00
+AZ6742,ITA Airways,22:50,02.19,2026/05/11,25/05/2026,usd 288,0,TUN  ,MAD,mADRID,Southern Europe,synthetic_placeholder,N/A
+LH1327,  Lufthansa,03:00:00,05.35,2026-03-13,2026-04-02,,0,TUN,FRA,Frankfurt,Central Europe,aviationstack,unknown
+LH7791,LUFTHANSA,5:50 PM,21:11,2026-04-02,2026-04-12,USD 119,0,TUN,CAI,Cairo,,synthetic_placeholder,2026-03-12T22:55:32
+PC200,Pegasus Air,05:10,08.34,2026-03-26,2026-04-05,USD 346,none,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+U21754,EasyJet,06.50,10:40:00,2026-05-26,2026-05-31,273,1,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T00:00:00
+MS5726,EgyptAir,21:10:00,04:34,2026-05-11,25/05/2026,€356,,TUN,DXB,Dubai,middle east,synthetic_placeholder,2026-03-12T00:00:00
+BA919,British Airways,,2:00 AM,2026-04-02,2026-04-12,USD 532,,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T22:52:48
+TU744,TUNISAIR  ,7:15 AM,09.50,2026/03/11,2026-04-02,,0,TUN,FRA,FRANKFURT  ,Central Europe,aviationstack,2026-03-12T22:56:02
+ME8881,middle east airlines,07:30,11.40,26/03/2026,2026-04-02,€285,0,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+PC614, PEGASUS ,05.05,9:38,"Apr 02, 2026",2026-04-09,USD 164,0,TUN,BEY,Beirut,Middle East  ,synthetic_placeholder,2026-03-12T00:00:00
+FR4019,,14:40:00,18:23:00,2026-04-11,21/04/2026,USD 259,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+PC9853,PEGASUS,6:50 AM,,2026-03-26,2026-04-09,$172,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+BA9133,BRITISH AIRWAYS,21:45,00.53,2026-04-11,2026/04/25,usd 143,1,TUN,CMN, Casablanca ,nORTH aFRICA,synthetic_placeholder,1773273600
+KL3728,KLM,05:30,08.03,2026-04-26,2026-05-01,USD 113,1,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+MS1624,EgyptAir,,02:07,2026-04-26,2026-05-03,USD 261,0,TUN  ,BEY,Beirut,Middle East,synthetic_placeholder,1773356250
+TU9340,Tunisair,05:45,08:58,2026-04-02,2026-04-09,USD 274,1,TUN,CDG,Paris  ,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+U25049,Easyjet,5:35 AM,9:55 AM,"Jun 10, 2026",2026-06-24,USD 247,1,TUN,IST,Istanbul,Turkey,synthetic_placeholder,1773273600
+FR1937,ryanair,06.20,09.10,2026-05-11,2026-05-18,USD 117,1,  TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+AF1488,,16:20,19:48:00,05/11/2026,2026-05-18,€254,0,TUN,CAI, Cairo ,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+TU705,Tunisair,10:25 PM,12:10 AM,03/12/2026,2026-04-02,,0,TUN,CMN,Casablanca,North Africa,aviationstack,2026-03-12T22:55:34
+ME2323,Middle East Airlines,5:45 PM,20:35:00,2026-04-02,2026-04-07,148 USD,1,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,unknown
+W69440,Wizz Air  ,5:10,08:29:00,26/04/2026,2026-05-10,USD 0.01,,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+U24633,Easyjet,21.35,00:20:00,2026-05-26,06/05/2026,78 USD,-1,TUN,CAI,Cairo,North  Africa,synthetic_placeholder,N/A
+FR4685,RYANAIR,10:40,14:18:00,2026-04-02,2026-04-16,€178,,TUN,CMN, Casablanca ,,synthetic_placeholder,1773356159
+UNKNOWN,Luft Hansa,12:35,6:08 PM,04/02/2026,"Apr 09, 2026",$337,1,TUN,DXB,Dubai,middle east,synthetic_placeholder,2026-03-12T00:00:00
+TU2939,Tunisair,21:30,12:58 AM,2026-05-11,2026-05-21,USD 153,1,TUN,CMN,cASABLANCA,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+TU9035,tunisair,12:15 PM,15:57:00,2026-05-26,2026/06/05,275 USD,1,tun,LHR,London,,synthetic_placeholder,1773273600
+LH4090,Lufthansa,7:50,13:45,10/06/2026,2026-06-24,USD133,1,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T00:00:00
+IB8094,Iberia,3:50 PM,7:11 PM,2026-05-26,31/05/2026,€177,1,  TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+AT2085,Royal Air Maroc,16:10,19:49:00,2026-04-11,2026-04-18,USD 195,1,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+AT9356,Royal Air Maroc,16:20,21:19,2026-04-26,2026-05-06,USD 527,1,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+MS8451,EgyptAir,10:30,13:59,"May 11, 2026",2026-05-21,,0,tun,FCO,ROME,Southern Europe,synthetic_placeholder,1773273600
+W67611,Wizz Air,,10:36:00,2026-05-11,2026-05-25,USD 218,1, TUN ,MAD,  Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+TU-714,QATAR AIRWAYS,9:00 AM,13.41,2026/04/02,2026-04-07,USD 99999,1,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+ME1227,,07:40,10:59,05/11/2026,2026-05-16,USD 323,2,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+EK2421,Emirates,10:00:00,2:09 PM,2026-05-11,2026-05-18,USD 336,1,TUN,IST,Istanbul,TURKEY,synthetic_placeholder,2026-03-12 22:54:57
+TU214,Tunisair  ,06:55:00,11:35:00,12/03/2026,2026-04-02,,0,TUN,IST,Istanbul,Turkey,aviationstack,2026-03-12T22:54:44
+TU148,Tunisair,14.55,23:30,2026/03/12,04/02/2026,,0,tun,DXB,Dubai,Middle East,aviationstack,03-12-2026
+VY9840,vueling,16:00:00,19:28,2026/04/02,2026-04-09,USD 270,0,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+BA2661, British Airways ,11:20,2:55 PM,11/05/2026,2026-05-25,USD 282,1,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+EK3624,Emirates,07:10,10.16,2026-05-11,25/05/2026,USD 150,1,tun,FCO,Rome,Southern Europe,synthetic_placeholder,unknown
+U25049,Easyjet,5:35 AM,9:55 AM,"Jun 10, 2026",2026-06-24,USD 247,1,TUN,IST,Istanbul  ,Turkey,synthetic_placeholder,2026-03-12T00:00:00
+TK6582,turkish airlines,17:20,22:57,2026/06/10,2026-06-20,USD 294,1,TUN,DXB,  Dubai,MIDDLE EAST,synthetic_placeholder,2026-03-12T00:00:00
+AF190,Air France,11:55,4:27 PM,26/04/2026,"May 10, 2026",USD 398,0,tun,BEY,Beirut, Middle East ,synthetic_placeholder,2026-03-12 00:00:00
+LH3550,Lufthansa,08.05,12.11,2026-04-02,12/04/2026,usd 146,0, TUN ,IST,iSTANBUL,Turkey,synthetic_placeholder,2026-03-12T00:00:00
+AT144,ROYAL AIR MAROC,16:40,7:35 PM,11-04-2026,2026-04-25,USD 221,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,03-12-2026
+AF5427,Air France,07.10,11.04,2026-04-11,2026-04-18,,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+131,Fleet Air International,09:30:00,11.10,2026-03-11,02/04/2026,,none,TUN,FCO,Rome,Southern Europe,aviationstack,2026-03-12 22:53:42
+AF5183,Air France,12:30,3:35 PM,2026-04-26,2026-05-01,199,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,12/03/2026 00:00
+, Air France ,19:45:00,00:04,2026-05-11,2026-05-25,USD 615,0,TUN,LHR,  London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+IB8921,Iberia,,17:33,2026-05-11,2026-05-18,USD 213,2,TUN,LHR,London,wESTERN eUROPE,synthetic_placeholder,2026-03-12T00:00:00
+QR4907,Qatar Air,16:40:00,,04/11/2026,04/18/2026,USD 275,2,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T22:54:41
+QR8967,Qatar Airways,10:40,13.12,2026-03-26,2026-04-02,116 USD,0,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+FR3440,,11:00,13:39,26-03-2026,2026-03-31,$353,0,TUN,FCO,Rome,sOUTHERN eUROPE,synthetic_placeholder,2026-03-12T00:00:00
+LH7012,Luft Hansa,15.05,,"Mar 26, 2026",2026-04-09,usd 311,0,TUN,CDG,Paris,,synthetic_placeholder,2026-03-12T00:00:00
+VY8338,Vueling,22:00,04:59,02-04-2026,"Apr 07, 2026",USD 152,1,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T00:00:00
+MS5853,Egypt Air,1:40 PM,18:14:00,2026-05-11,05/25/2026,USD 499,1,TUN,LHR,London,Western Europe,synthetic_placeholder,N/A
+lh1327,,8:30,12:00 PM,2026-04-02,2026-04-09,USD 268,2,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+IB5872,Iberia,06:45:00,10:52 AM,2026-04-11,2026-04-16,USD 0.01,1,  TUN,CDG,paris,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+KL6844,KLM,16:30,7:29 PM,26/03/2026,2026-04-09,USD 140,,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+TK9134,Turkish Airlines,05:00:00,,2026/05/11,2026/05/21,USD 15000,0,tun  ,FCO,Rome,Southern Europe,synthetic_placeholder,03-12-2026
+AT5582,ROYAL AIR MAROC,18.25,9:35 PM,2026/04/11,2026-04-25,123,1,TUN,CAI,cAIRO,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+MS5859,EgyptAir,14:35,18:59,"May 26, 2026",2026-06-05,USD 408,1,TUN,LHR,london,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+U28484,EASYJET,12:20,15:50:00,"Apr 11, 2026",2026-04-21,usd 260,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+KL2177,KLM Royal Dutch,17:15,19.55,2026-03-12,2026-04-02,,0,TUN,CDG,Paris,Western Europe,aviationstack,2026-03-12T22:52:26
+AF2188,Air france,22:00:00,02.45,2026/05/26,2026/06/02,,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+EK5307,Emirates,18.10,22:14,2026-05-11,2026/05/18,$481,,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12 22:56:22
+  U2646,easyJet  ,09.50,3:31 PM,2026-05-11,2026-05-21,USD 159,1,TUN,DXB,Dubai,Middle East,synthetic_placeholder,03-12-2026
+LH6676,Lufthansa,15:40,19:04,2026-04-26,2026-05-06,215,1,TUN,FCO,rOME,Southern Europe,synthetic_placeholder,2026-03-12 00:00:00
+VY1237,Vueling,12:00,15.09,10-06-2026,2026-06-17,€183,0,TUN,CAI,  Cairo,,synthetic_placeholder,2026-03-12T00:00:00
+U22546,easyJet,5:20 AM,09.14,2026/05/11,2026-05-18,USD 99999,,TUN,CMN,cASABLANCA,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+W64415,wizz air,8:20,,2026-06-10,20-06-2026,$362,2,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+FR6724,Ryanair,13:30,17:43:00,2026-04-26,03-05-2026,340,1,TUN,BEY,Beirut,Middle East,synthetic_placeholder,unknown
+EK4165,emirates,10:30,13.02,2026/04/02,2026-04-09,USD 195,2,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+VY2622,Vueling,,00:38:00,"May 11, 2026",2026-05-16,usd 217,2,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+MS2812,EgyptAir,17:10:00,20:24,2026-06-10,2026-06-17,USD 583,1,TUN,CDG,PARIS,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+TK2160,Turkish Airlines,7:55 AM,,2026-04-02,2026/04/07,203 USD,0,TUN,DXB,Dubai,Middle East  ,synthetic_placeholder,2026-03-12T00:00:00
+U22755,EasyJet,19:20:00,11:30 PM,"Apr 11, 2026",2026-04-25,,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T00:00:00
+ W64571 ,Wizz Air,18.10,22:02,"Mar 26, 2026",2026-04-05,USD 340,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+BA5138,BA,20:00:00,23:10,26/03/2026,05-04-2026,371,2,tun,MAD,Madrid,  southern europe,synthetic_placeholder,12/03/2026 00:00
+QR4347,QatarAirways,11:50,16:29,2026-04-26,2026-05-06,USD 280,0,TUN,LHR,London,Western Europe,synthetic_placeholder,unknown
+ME6025,Middle East Airlines,17:05:00,20:54,11-05-2026,2026-05-16,€540,1,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+PC7125,Pegasus  Airlines,12:40:00,4:44 PM,2026/06/10,"Jun 24, 2026",$425,,TUN,LHR,London,Western  Europe,synthetic_placeholder,1773273600
+  AT2721,Royal Air Maroc,21:35,00:13:00,2026-04-02,2026-04-09,USD 127,0,TUN,CMN,Casablanca  ,North  Africa,synthetic_placeholder,2026-03-12T00:00:00
+KL4169,KLM,,21:35,"Apr 26, 2026",2026-05-10,USD 209,1,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T22:54:41
+MS8330,EgyptAir,13:30,17.45,2026-03-26,02-04-2026,USD 406,0,TUN,LHR,London,Western  Europe,synthetic_placeholder,unknown
+W65153,Wizz Air,16.30,19.09,2026-04-02,2026-04-07,USD 242,0,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+KL3395,KLM,1:40 PM,16.58,2026-05-11,"May 18, 2026",USD 359,2,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,unknown
+AZ863,ITA Air,11:25,12:50 PM,2026/03/11,04/02/2026,,0,TUN,FCO,Rome,Southern Europe,aviationstack,2026-03-12T22:53:42
+ME667,middle east airlines,21:20:00,00.13,2026-04-11,2026-04-18,USD 91,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+AF1060,Air France,10.30,14.13,10-06-2026,2026-06-17,USD344,0,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12 00:00:00
+ME1462,middle east airlines,10:50,14:37,2026-03-26,04/09/2026,USD 126,0,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+QR6448,,14:30,18.29,11-05-2026,05/25/2026,USD 114,0,TUN,IST,Istanbul,Turkey,synthetic_placeholder,12/03/2026 22:54
+TU7834,Tunisair,12.00,14:55,11-05-2026,25/05/2026,USD 98,1,TUN,CAI,Cairo,,synthetic_placeholder,2026-03-12T22:55:32
+PC6567,Pegasus Airlines,21:20,12:46 AM,2026-04-02,"Apr 07, 2026",,0,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+  VY8997,VUELING,11:00:00,14:28,2026-04-02,2026/04/07,USD 370,0,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+TK7342,Turkish  Airlines,6:50 AM,10:27,04/02/2026,2026-04-09,USD448,0,TUN,LHR,London,western europe,synthetic_placeholder,2026-03-12T00:00:00
+U24020,EASYJET,14:35,18:54,04/11/2026,2026-04-18,USD 435,0,TUN,CDG,Paris,  WESTERN EUROPE,synthetic_placeholder,2026-03-12T00:00:00
+AZ867,ITA Airways,7:00 PM,20.25,2026-03-12,2026/04/02,,0,tun,FCO,Rome,Southern Europe,aviationstack,03-12-2026
+QR679,QatarAirways,18.20,22.15,26/04/2026,2026-05-10,436,2,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T22:52:48
+FR8253,ryanair,10.10,12:25:00,2026-05-11,2026-05-25,€364,1,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+TK424,Turkish  Airlines,8:00,15:12,04/11/2026,2026-04-25,USD 372,2,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T22:54:41
+TK8546,turkish airlines,09.55,13:24,"Mar 26, 2026",31/03/2026,USD 405,0,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+QR4122,Qatar Airways,22:35:00,01:46,2026-05-26,05/06/2026,usd 228,0,TUN,CMN,cASABLANCA,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+AZ1094,ITA airways,17.10,23:05:00,2026-05-11,2026-05-16,USD 242,0,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T22:54:41
+U27050,Easyjet,17:10:00,8:15 PM,26/03/2026,2026-04-05,USD 469,0,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T22:52:48
+VY3737,Vueling Airlines,1:35 PM,6:26 PM,2026-03-26,02-04-2026,€308,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+QR2746,  QATAR AIRWAYS,14:50:00,18:35:00,2026-05-11,2026-05-16,€240,,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+ TU148 ,Tunisair,14.55,23:30,2026/03/12,04/02/2026,,0,TUN,DXB,Dubai,MIDDLE EAST,aviationstack,N/A
+BA2700,BRITISH AIRWAYS,06:15:00,10.48,2026-05-26,2026/06/02,USD 437,0,tun,LHR,London, Western Europe ,synthetic_placeholder,2026-03-12 00:00:00
+EK5521,emirates,17.55,21.38,2026-04-02,2026-04-09,USD 293,0,TUN,LHR,london,western europe,synthetic_placeholder,2026-03-12T00:00:00
+VY9840,vueling,16:00:00,19:28,2026/04/02,2026-04-09,USD 270,0,TUN,MAD,Madrid,Southern  Europe,synthetic_placeholder,2026-03-12T22:56:56
+ FR1288 ,Ryanair,09:50,12.58,2026-04-11,2026-04-25,197 USD,2,tun,CAI,  Cairo, North Africa ,synthetic_placeholder,2026-03-12T00:00:00
+TU606,Tunis  Air,,17:25:00,2026/03/11,2026-04-02,,0,TUN,MAD,Madrid,Southern Europe,aviationstack,2026-03-12T22:56:23
+U29902,EasyJet,11:50,15:00,2026-04-02,2026/04/09,USD 200,0,TUN  ,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+AZ5290,ITA Airways,7:30,10:57,"Apr 11, 2026",2026-04-25,USD 220,1,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+TK662,turkish airlines,11:00 AM,15:55,2026-03-12,2026-04-02,,one, TUN ,IST,Istanbul,,aviationstack,2026-03-12T22:54:44
+TK658,,23:35,04:20:00,2026-03-11,02/04/2026,,0,TUN,IST,Istanbul, Turkey ,aviationstack,2026-03-12T22:54:44
+  VY2046,VUELING,21:35:00,01:43,2026-03-26,09/04/2026,USD 325,2,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,12/03/2026 00:00
+IB9204,iberia,8:30,11.21,04/11/2026,2026-04-21,$211,0,TUN,CAI,Cairo, North Africa ,synthetic_placeholder,2026-03-12T22:55:32
+KL970,KLM,21:30:00,1:51,2026-04-11,2026-04-10,$286,,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,N/A
+QR1034,Qatar Air,22:40:00,02.21,2026-04-02,2026-04-16,$241,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+FR125,Ryanair,09:10,12:16 PM,2026-05-11,05/16/2026,USD 562,1,TUN,CDG,Paris,Western Europe,synthetic_placeholder,unknown
+TK9719,Turkish Airlines,1:00 PM,16:38,2026-04-26,2026-05-06,USD 578,1,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+TK7725,Turkish  Airlines,21:30:00,12:39 AM,2026-03-26,2026/04/09,USD 149,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+VY7367,Vueling,6:35,10:51,2026-04-26,2026-05-01,USD 391,0,TUN,MAD,Madrid,southern europe,synthetic_placeholder,2026-03-12T00:00:00
+ME263,Middle East Airlines,13:10:00,15:42,"Apr 02, 2026",2026-04-09,USD 97,0,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+QR7641,Qatar Airways,17:00,21.17,2026-06-10,2026-06-15,€158,1,TUN,IST,Istanbul,tURKEY,synthetic_placeholder,2026-03-12T00:00:00
+ME5196,Middle East Airlines,16:10,10:52 PM,2026/05/26,2026-06-05,USD 227,1,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T00:00:00
+EK6039,Emirate Airlines,17:25:00,19.59,2026-04-11,04/21/2026,usd 109, 0,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+AZ7578, ITA Airways ,,1:09,02-04-2026,2026-04-09,USD 365,,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+AZ2102,ita airways,9:40 AM,,26-03-2026,2026-04-05,USD 502,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+FR8876,Ryanair,17.00,20:18:00,03/26/2026,2026/04/05,,1,TUN,CDG,Paris,Western Europe,synthetic_placeholder,unknown
+  BA3877,British Airways,22:25,01:56,2026-04-11,2026-04-08,USD379,0,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+QR9433,Qatar Airways,10:05,1:58 PM,2026-03-26,2026-03-31,USD 275,,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+AZ5220,  ITA airways,,1:34,2026-04-26,03-05-2026,USD 350,1,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T00:00:00
+BJ520,Nouvelair Tunisie,16.00,6:35 PM,2026-03-12,2026-04-02,,0,TUN,CDG,Paris,WESTERN  EUROPE,aviationstack,2026-03-12T22:52:26
+BA8418,British Airways,07:20:00,14:22,"May 26, 2026",2026-06-02,€353,2,TUN,DXB,Dubai,  Middle East,synthetic_placeholder,unknown
+BA7450,British Airways,08.00,11:33,2026/04/11,2026-04-21,,1,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+EK8718,Emirates,11:50,18.35,2026-05-11,18/05/2026,USD 210,0,TUN,DXB,DUBAI,middle east,synthetic_placeholder,unknown
+LH880,Luft Hansa,9:20 PM,0:51,2026-05-11,2026-05-18,USD 304,,TUN,BEY,Beirut, MIDDLE EAST ,synthetic_placeholder,2026-03-12T22:57:30
+IB4431,Iberia,7:40 PM,23:10,11-04-2026,2026-04-18,354 USD,1,TUN,MAD,Madrid,sOUTHERN eUROPE,synthetic_placeholder,2026-03-12T00:00:00
+KL536,,20:00,23.33,2026-05-26,05/06/2026,212,1,TUN  ,MAD,Madrid,Southern Europe,synthetic_placeholder,unknown
+PC7125,Pegasus Airlines,12:40:00,4:44 PM,2026/06/10,"Jun 24, 2026",$425,,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+AF9045,Air France,08:45:00,11:59 AM,"Apr 11, 2026","Apr 18, 2026",$153,0,TUN  ,CAI, cAIRO ,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+IB7413,  Iberia,16:50:00,21.28,2026-04-02,12/04/2026,USD 99999,1,TUN,BEY,Beirut,Middle East,synthetic_placeholder,12/03/2026 22:57
+EK3148,Emirates,5:25 PM,21:53,11/05/2026,2026-05-21,USD 254,0,tun,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12 00:00:00
+TK6115,Turkish Airlines,4:20 AM,,2026/03/13,2026-04-02,,0,TUN,IST,istanbul,Turkey,aviationstack,2026-03-12T22:54:44
+AZ1224,ITA Airways,20:00:00,00:07:00,11/04/2026,2026-04-16,USD 163,0,TUN,IST,iSTANBUL,Turkey,synthetic_placeholder,2026-03-12 00:00:00
+FR2300,Ryanair,15:00,19:11,2026/04/26,03/05/2026,usd 479,1,tun,CDG,Paris,Western Europe,synthetic_placeholder,03-12-2026
+ ME4620 ,Middle East Airlines,8:50 AM,12:23,2026-04-02,2026-04-12,USD 512,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T00:00:00
+ TK658 ,,23:35,04:20:00,2026-03-11,02/04/2026,,0,TUN,IST,Istanbul,Turkey,aviationstack,1773356084
+KL3230,KLM,13.25,15:50:00,2026-04-02,12-04-2026,USD 306,0,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,N/A
+U29997,easyJet,22:20:00,01.52,2026-03-26,2026-04-09,520 USD,0,TUN,LHR,London,Western  Europe,synthetic_placeholder,2026-03-12T22:53:39
+KL3496,,,17:36:00,2026-04-02,2026-04-09,usd 321,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T00:00:00
+AF1386,Air France,08.00,11:27:00,2026/03/26,2026-04-09,287 USD,1,TUN,FCO,Rome,,synthetic_placeholder,2026-03-12T22:54:04
+AZ863,  ITA Airways,11:25,12:50,03/12/2026,2026-04-02,,0,TUN,FCO,Rome,Southern Europe,aviationstack,2026-03-12T22:53:42
+U29759,EasyJet,22:55:00,2:41,04/11/2026,2026/04/16,USD 337,0,TUN,LHR,London,Western  Europe,synthetic_placeholder,unknown
+BA4236,British Airways,12.10,14.15,2026-04-26,2026-05-03,USD 204,1,TUN  ,FCO,Rome,sOUTHERN eUROPE,synthetic_placeholder,2026-03-12T22:54:04
+n/a,EMIRATES,12:55:00,16.45,2026-04-11,2026-04-18,USD341,1,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12 00:00:00
+MS3870,EgyptAir,8:55 PM,00:33:00,2026-03-26,2026-03-31,USD 147,0,TUN,IST,Istanbul,Turkey,synthetic_placeholder,N/A
+FR4286,Ryanair,5:15 AM,,"Apr 26, 2026",2026-05-01,USD 337,0,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+PC1631,Pegasus Airlines,09:50,13.53,26-04-2026,2026-05-06,USD 322,,TUN,IST,Istanbul,Turkey,synthetic_placeholder,12/03/2026 00:00
+AT573,ROYAL AIR MAROC,18:20:00,20:30,03/11/2026,02-04-2026,,0,TUN,CMN,Casablanca,North Africa  ,aviationstack,2026-03-12T22:55:34
+W68956,Wizz Air,,,2026/04/26,2026-05-03,USD 417,0,TUN,FCO,Rome,,synthetic_placeholder,unknown
+EK748,emirates,14:55,11:30 PM,2026-03-11,02-04-2026,,0,TUN,DXB,Dubai,Middle East,aviationstack,2026-03-12T22:54:07
+TU8719,,15:00,17:15,2026-04-11,2026-04-18,USD 164,1,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+IB823,Iberia,9:40 AM,,2026-04-26,"May 01, 2026",$128,1,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,unknown
+QR8898,Qatar airways,06:20:00,10:38:00,2026-03-26,2026-03-24,$201,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,12/03/2026 22:57
+LH133,Luft Hansa,19:20,12:13 AM,02-04-2026,"Apr 09, 2026",USD 325,0,TUN,LHR,London,WESTERN EUROPE,synthetic_placeholder,03-12-2026
+TU752,TUNISAIR,12:35:00,14:00,2026-03-11,2026-04-02,,0,TUN,FCO,Rome,Southern Europe,aviationstack,2026-03-12T22:53:42
+lh1327,Express Air Cargo,18:55,21.25,2026-03-12,2026-04-02,,0,TUN,CDG,Paris,WESTERN EUROPE,aviationstack,2026-03-12T22:52:26
+BJ3357,Nouvelair Tunisie,05:05:00,08.54,2026-04-26,2026/05/01,USD 476,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12 00:00:00
+AT6242,Royal Air Maroc,,10:15 AM,2026-03-26,2026-04-09,usd 304,2,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,unknown
+FR1190,RyanAir,17:40,,04/02/2026,2026-04-16,,0,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T22:54:57
+BA5649,British Airways,10:20,1:44 PM,05/11/2026,2026-05-21,USD 234,-1,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+VY3058,VUELING,12:50,,2026/03/26,03/31/2026,USD 145,2,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+TU7703,Tunisair,21:00,01:27:00,2026-04-02,04/07/2026,USD 216,0,TUN,MAD,Madrid,southern europe,synthetic_placeholder,1773356216
+ME2323,  Middle East Airlines,5:45 PM,20:35:00,2026-04-02,2026-04-07,148 USD,1,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+VY6670,Vueling,11:40,15:27:00,2026-05-11,2026-05-18,USD 199,0,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T22:54:57
+U26170,EASYJET,15:55,19:23,"Apr 11, 2026",2026-04-18,USD 361,,TUN,FRA,Frankfurt,cENTRAL eUROPE,synthetic_placeholder,2026-03-12T00:00:00
+LH3666, Lufthansa ,19:20,23:47:00,"Apr 11, 2026",04/21/2026,USD 0.01,1,TUN,IST,Istanbul,Turkey,synthetic_placeholder,1773356097
+W61780,Wizz Air,18.05,21:43,2026-06-10,2026-06-15,USD 256,0,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+LH3295,Lufthansa,06:20:00,09:49,"Mar 26, 2026",2026-03-31,USD 179,1,TUN,MAD,  Madrid,SOUTHERN EUROPE,synthetic_placeholder,2026-03-12T22:56:56
+IB7953,IBERIA,10:40,5:36 PM,2026-04-26,2026-05-06,USD 405,1,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T22:54:41
+ME6092,Middle East Airlines,12:50:00,17:25:00,2026-03-26,2026-04-02,437,1,TUN,LHR,lONDON,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+W67381,Wizz Air,16:40,,2026-04-02,2026-04-07,255,0,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T22:54:04
+QR1016,QATAR AIRWAYS,10:35,14.39,2026/05/11,2026-05-18,USD 275,0,TUN,BEY,Beirut,,synthetic_placeholder,2026-03-12T00:00:00
+FR9425,RYANAIR,13:10,16:16,2026-05-26,02/06/2026,USD 264,,TUN,MAD,Madrid,southern europe,synthetic_placeholder,unknown
+BJ3446,NOUVELAIR,7:30 AM,14:18,05/11/2026,2026-05-16,USD 407,2,TUN,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T00:00:00
+U29948,EASYJET,16.40,20:44:00,2026-04-11,2026-04-16,USD402,1,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+LH1323,Lufthansa,12:45 PM,,2026-03-11,02/04/2026,,0,TUN,FRA,Frankfurt,Central Europe,aviationstack,unknown
+TU9139,  Tunisair,16:20,8:26 PM,2026/04/02,2026/04/12,USD 142,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,12/03/2026 22:57
+AF4898,AF,9:40 PM,00:10:00,2026/04/02,2026-04-07,USD 161,2,TUN,CMN,Casablanca,North  Africa,synthetic_placeholder,2026-03-12T22:55:59
+BA8147,British Airways,,17.23,04/26/2026,2026-05-01,$308,0, TUN ,FRA,FRANKFURT,Central Europe,synthetic_placeholder,2026-03-12T00:00:00
+TK6336,Turkish  Airlines,00:50,05:25,13/03/2026,2026-04-02,,0,TUN,IST,iSTANBUL,Turkey,aviationstack,2026-03-12 22:54:44
+VY5690,Vueling,06:25,10:42 AM,2026-06-10,15-06-2026,usd 541,0,  TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+  KL7130,KLM,4:40 PM,19.13,2026-04-02,2026-04-07,USD 308,0,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+U24433,EasyJet,08:05,10:39:00,2026-06-10,2026-06-20,$367,0,TUN,FCO,rome, southern europe ,synthetic_placeholder,2026-03-12T00:00:00
+BJ640,,07:00,11:50:00,12-03-2026,2026-04-02,,0,TUN  ,IST,Istanbul,Turkey,aviationstack,2026-03-12T22:54:44
+AT573, RAM ,6:20 PM,20:30,2026-03-12,2026-04-02,,0,TUN,CMN,Casablanca,North Africa,aviationstack,2026-03-12T22:55:34
+BJ520,Nouvelair Tunisie,16.00,6:35 PM,2026-03-12,2026-04-02,,0,TUN,CDG,Paris,Western  Europe,aviationstack,2026-03-12T22:52:26
+BJ9549,NOUVELAIR,,19:18,2026-04-02,"Apr 09, 2026",USD 139,0,TUN,BEY,Beirut,middle east,synthetic_placeholder,2026-03-12T00:00:00
+AT9049,,05:50:00,10:07 AM,"Apr 11, 2026",04/18/2026,,1,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T22:54:57
+TK664,Turkish Air,17.35,10:30 PM,12-03-2026,04/02/2026,,,TUN,IST,Istanbul,Turkey,aviationstack,12/03/2026 22:54
+FR8141,ryanair,20:40,1:18,2026-05-26,2026-06-09,USD 563,1,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+QR2540,Qatar airways  ,5:50 AM,08.42,02-04-2026,"Apr 16, 2026",USD 219,0,TUN,CAI,cAIRO,North Africa,synthetic_placeholder,03-12-2026
+ME7849,MIDDLE EAST AIRLINES,12:45:00,15:49,11-04-2026,2026-04-18,USD 167,0,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+VY8509,Vueling,10:30 AM,13:48:00,2026-04-02,12-04-2026,$377,0,tun,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12 22:54:04
+MS1498,Egypt    Air,16.10,19:41:00,2026-05-26,"Jun 05, 2026",USD 185,0,TUN  ,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+QR6311,Qatar Airways,17:25:00,20:44,2026-03-26,2026-04-05,USD 348,1,TUN,FRA,Frankfurt,cENTRAL eUROPE,synthetic_placeholder,2026-03-12T00:00:00
+AT1359,ROYAL AIR MAROC,9:50 AM,12.46,2026-04-26,2026-05-01,$177,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+UA7778,United Airlines,11:25:00,12:50 PM,12/03/2026,2026-04-02,,0,TUN,FCO,Rome,Southern Europe,aviationstack,2026-03-12T22:53:42
+KL4306,KLM,13:20,15:50,26-04-2026,10-05-2026,USD 144,,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T22:55:32
+n/a,,14.35,17:41,2026/06/10,2026-06-24,200,,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T00:00:00
+KL1969,KLM,15:10:00,19:36,04/26/2026,2026-05-10,USD 214,1,TUN,IST,Istanbul,turkey,synthetic_placeholder,2026-03-12T00:00:00
+TK6755,Turkish Airlines,18:20,22:17,2026-05-26,2026-06-05,USD -1,1,tun,FRA,Frankfurt  ,Central Europe,synthetic_placeholder,1773273600
+,KLM,06.50,11:13,2026/04/26,2026-05-01,USD 539,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+AZ7205,ITA airways,5:00 AM,08.13,2026-03-26,04/09/2026,€300,2,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,unknown
+QR7598, Qatar Airways ,20:50,23:30,"Jun 10, 2026",2026-06-24,USD 98,1,TUN,CAI,Cairo,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+TU5818,,4:20 PM,19:25,2026-05-11,2026/05/21,USD 119,2,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T22:55:59
+TU9003,Tunis Air,,23:50,2026-04-11,2026/04/21,USD 235,0,TUN,IST,Istanbul,,synthetic_placeholder,unknown
+MS5994,EgyptAir,18:40:00,23:16,2026-04-26,2026-05-01,373 USD,1,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+QR2701,Qatar Airways,16.10,20:36:00,2026-04-11,2026-04-21,307 USD,0,TUN,BEY,Beirut,Middle  East,synthetic_placeholder,2026-03-12T22:57:30
+VY3058,  VUELING,12:50,,2026/03/26,03/31/2026,USD 145,2,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,N/A
+AF225,Air France,13.30,16:35:00,2026-04-26,2026-05-06,314 USD,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+BJ5379,,22:00:00,1:57,2026/04/11,"Apr 25, 2026",USD 254,1,TUN,BEY,Beirut,Middle East,synthetic_placeholder,03-12-2026
+AZ4652,ITA Airways,1:00 PM,17.08,2026-04-02,2026-04-16,USD 255,0, TUN ,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+AZ3597,ITA Air,19:30:00,23:51,2026-03-26,2026-03-31,USD 502,0,TUN,LHR,London, Western Europe ,synthetic_placeholder,2026-03-12T22:53:39
+PC9414,Pegasus Airlines,1:10 PM,16:52:00,2026-03-26,2026-04-02,$447,1,TUN,LHR,London,,synthetic_placeholder,2026-03-12T22:53:39
+VY3238,vueling,16.30,20:00,2026-05-11,21-05-2026,$131,1,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,1773356159
+QR3861,Qatar Airways,18:40,11:10 PM,02/04/2026,2026/04/09,389 USD,0,TUN,BEY,Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+BA4044,  British Airways,14:35,5:37 PM,2026-04-26,2026-05-10,USD393,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T00:00:00
+VY6384,Vueling,6:35 PM,23:03,2026-05-11,05/21/2026,USD 313,1,TUN,FRA,FRANKFURT,Central Europe,synthetic_placeholder,2026-03-12T00:00:00
+EK9132,emirates,,12:06 AM,2026/04/11,16-04-2026,USD 364,1,TUN,LHR,  London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+MS470,,10:40,15:02,26/03/2026,2026-04-02,$354,0,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T22:56:22
+TU7342,Tunisair,18:00,21.16,2026/05/26,09-06-2026,USD 354,1,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+PC929,pegasus  airlines,12:35 PM,,2026-03-26,05/04/2026,USD 375,0,TUN,MAD,Madrid,  Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+QR4794, Qatar Airways ,14:10,17.15,2026-04-11,"Apr 18, 2026",,,TUN  ,MAD,Madrid,,synthetic_placeholder,2026-03-12T22:56:56
+AZ3688,  ITA Airways,13.10,17:01,2026-04-26,2026-05-06,€264,1,TUN,IST,iSTANBUL,Turkey,synthetic_placeholder,2026-03-12T22:54:57
+ BJ4803 ,Nouvelair Tunisie,21.05,00:32:00,26-03-2026,2026-04-05,207,0,TUN,IST,Istanbul,Turkey,synthetic_placeholder,2026-03-12T00:00:00
+FR5824,Ryanair,7:40,10.47,2026-04-11,04/18/2026,USD 227,0,tun,CAI,Cairo,North Africa,synthetic_placeholder,03-12-2026
+EK2882,Emirates,22:20,2:19,02/04/2026,2026-04-09,USD 273,0,TUN,BEY,  Beirut,Middle East,synthetic_placeholder,2026-03-12T22:57:30
+AZ2951,ITA airways,2:40 PM,17:51,2026-04-11,2026-04-25,,2,TUN,IST,Istanbul  ,Turkey,synthetic_placeholder,2026-03-12 00:00:00
+U22660,EASYJET,12:50 PM,3:30 PM,2026-04-11,04/25/2026,USD 80,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,unknown
+W65425,wizz air,19:45,00.09,2026-04-26,"May 03, 2026",USD 395,0,  TUN,LHR,London,Western Europe,synthetic_placeholder,unknown
+AT2989,Royal Air Maroc,12.50,19:18,2026-04-26,03-05-2026,USD 378,,tun,DXB,Dubai,Middle East,synthetic_placeholder,2026-03-12T22:54:41
+BJ7638,NOUVELAIR,18:20,8:56 PM,"Apr 26, 2026",05/10/2026,USD 85,0,TUN,CAI,Cairo,North Africa,synthetic_placeholder,1773273600
+LH6043,Lufthansa,19:00:00,11:42 PM,2026-03-26,04/09/2026,,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+FR2050,Ryan Air,14.40,6:07 PM,03/26/2026,2026/04/09,USD 283,1,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,unknown
+KL5061,KLM,15.50,6:18 PM,2026-04-26,2026-05-10,€359,0,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+MS6320,egyptair  ,22:55:00,02.19,2026-04-26,2026-05-06,USD 258,1,TUN,FRA,Frankfurt,Central Europe,synthetic_placeholder,2026-03-12T00:00:00
+MS7234,EgyptAir,19.10,23:00:00,26-04-2026,01/05/2026,USD 177,1,TUN,MAD,  Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
+MS2812,EgyptAir,17:10:00,20:24,2026-06-10,2026-06-17,USD 583,1,TUN,CDG,Paris,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+BA8304,British Airways,9:30 AM,13.44,2026-04-26,05/10/2026,USD 272,0,TUN,LHR,London  ,Western Europe,synthetic_placeholder,2026-03-12T22:53:39
+AT5671,Royal Air Maroc,15:40:00,,2026-04-11,2026-04-25,USD 346,0,TUN,BEY,bEIRUT,mIDDLE eAST,synthetic_placeholder,2026-03-12T22:57:30
+W6522,WizzAir,,13:02,2026/06/10,"Jun 17, 2026",USD 276,1,TUN,CDG,Paris,,synthetic_placeholder,2026-03-12T00:00:00
+BA7937,British Airways,06.55,09:37:00,2026-06-10,2026-06-24,USD 148,0,TUN,CMN,CASABLANCA,North Africa,synthetic_placeholder,N/A
+  TK662,  TK Airlines,11:00 AM,15:55:00,"Mar 11, 2026",02/04/2026,,0, TUN ,IST,Istanbul,Turkey  ,aviationstack,2026-03-12T22:54:44
+QR7864,Qatar Air,22:10:00,5:26,04/02/2026,12/04/2026,USD 226,1,tun,DXB,Dubai, Middle East ,synthetic_placeholder,03-12-2026
+TK664,,17:35,22:30:00,2026-03-11,2026/04/02,,,TUN,IST,Istanbul,TURKEY,aviationstack,2026-03-12T22:54:44
+IB7313,Iberia Airlines,20:00:00,,2026-05-26,2026-06-02,USD 232,1,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+AT8408,RAM,15.45,21:52:00,2026/04/26,2026/05/01,$229,2,TUN,DXB,Dubai,Middle East,synthetic_placeholder,12/03/2026 00:00
+PC4820,Pegasus Air,05.30,08:10,03/26/2026,04/02/2026,USD 388,0,TUN,FCO,Rome,Southern Europe,synthetic_placeholder,2026-03-12T00:00:00
+ AF1976 ,Air France,19:40,22:32,"Apr 26, 2026",10-05-2026,USD 256,2,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+AF1185,AirFrance,17:15,19:55:00,2026-03-11,02/04/2026,,0,tun,CDG,Paris,Western Europe,aviationstack,unknown
+BA366,British Airways,17:35,21.08,2026-05-11,"May 16, 2026",401 USD,0,TUN,LHR,London,Western Europe,synthetic_placeholder,2026-03-12T00:00:00
+AF6843,Air France,20.00,11:31 PM,2026-04-11,2026/04/25,USD 166,0,TUN,BEY,beirut,,synthetic_placeholder,2026-03-12 22:57:30
+FR8949,Ryanair,07:55:00,11:20,2026/04/11,2026-04-25,USD 320,0,TUN,FRA,Frankfurt,central europe,synthetic_placeholder,2026-03-12T00:00:00
+AT3585  ,RAM,,9:44 AM,2026-06-10,24/06/2026,USD 156,1,TUN,CMN,Casablanca,North Africa,synthetic_placeholder,2026-03-12T00:00:00
+U27334,Easy Jet,14:20,18:41,04/02/2026,2026-04-07,USD 329,1,TUN,BEY,Beirut,MIDDLE EAST,synthetic_placeholder,2026-03-12T22:57:30
+ME3220,Middle East Airlines,22.30,01:17,2026-04-02,16/04/2026,€141,1,TUN,CAI,Cairo  , North Africa ,synthetic_placeholder,2026-03-12T22:55:32
+LH1531,lufthansa,18.30,20.33,2026-05-11,05/16/2026,USD 376,2,tun,FCO,Rome,sOUTHERN eUROPE,synthetic_placeholder,unknown
+BA8709,,21:40,02:02:00,26-03-2026,2026-04-02,231 USD,0,TUN,MAD,Madrid,Southern Europe,synthetic_placeholder,2026-03-12T22:56:56
