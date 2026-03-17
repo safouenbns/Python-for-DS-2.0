@@ -1,90 +1,151 @@
-# 🚦 Metro Interstate Traffic Volume — ML Pipeline
-
-> Predicting hourly I-94 westbound traffic volume using weather, time, and holiday features.  
-> **Dataset:** [UCI ML Repository](https://archive.ics.uci.edu/dataset/492/metro+interstate+traffic+volume) | 48,204 rows | Regression
+# ✈️ Flight Price Prediction — ML Pipeline
 
 ---
 
-## ⚙️ Installation & Setup
+## Project Synopsis
+
+An end-to-end ML pipeline that ingests round-trip flight pricing data from **flightapi.io**, processes it through EDA and feature engineering, trains a regression model tracked via MLflow, and serves predictions through a FastAPI endpoint.
+
+- **Target:** Predict the cheapest round-trip price for near-future flights
+- **Routes:** TUN → CDG · TUN → LHR · TUN → FCO
+- **API:** flightapi.io (30 credits · 2 per request · 15 max calls)
+- **Stack:** Python · Pandas · XGBoost · MLflow · FastAPI · Docker
+
+---
+
+## Installation & Setup
 
 ```bash
-# 1. Clone & navigate
-git clone https://github.com/your-username/metro-traffic-ml.git
-cd metro-traffic-ml
+# 1. Clone & enter
+git clone https://github.com/your-username/flight-price-prediction.git
+cd flight-price-prediction
 
-# 2. Create virtual environment
-python -m venv venv
-source venv/bin/activate  # Windows: venv\Scripts\activate
+# 2. Virtual environment
+python -m venv venv && source venv/bin/activate   # Windows: venv\Scripts\activate
 
-# 3. Install dependencies
+# 3. Dependencies
 pip install -r requirements.txt
 
-# 4. Download dataset
-python scripts/download_data.py
+# 4. Environment variables
+cp .env.example .env   # then add your FLIGHTAPI_KEY, MLflow URI, etc.
 
-# 5. Launch MLflow UI
-mlflow ui --port 5000
+# 5. MLflow server
+mlflow server --backend-store-uri sqlite:///mlflow.db --port 5000
 
-# 6. Start API
-uvicorn app.main:app --reload --port 8000
+# 6. FastAPI server
+uvicorn app.main:app --reload --port 8000   # docs at http://localhost:8000/docs
 ```
 
 ---
 
-## 🗓️ 7-Week Roadmap
+## Week Roadmap
 
-| Week | Title |
-|------|-------|
-| 1 | Exploratory Data Analysis (EDA) |
-| 2 | Data Preprocessing & Feature Engineering |
-| 3 | Baseline Models & MLflow Setup |
-| 4 | Advanced Models & Hyperparameter Tuning |
-| 5 | Model Evaluation & Validation |
-| 6 | FastAPI Development & Model Serving |
-| 7 | Polish, Testing & Deployment Prep |
-
----
-
-## 🏗️ Project Architecture
-
-```
-Raw Data → EDA → Feature Engineering → MLflow Training → Model Registry → FastAPI
-```
+| Week | Focus | Deliverable |
+|------|-------|-------------|
+| 1 | API integration & ingestion ✅ | `src/data/ingestion.py` + `data/raw/*.csv` |
+| 2 | Data cleaning & preprocessing | `src/data/preprocessing.py` + `data/processed/flights_clean.csv` |
+| 3 | Exploratory Data Analysis | `notebooks/01_EDA.ipynb` |
+| 4 | Feature engineering | `src/features/build_features.py` + `notebooks/02_Feature_Engineering.ipynb` |
+| 5 | Model training & MLflow tracking | `src/models/train.py` + MLflow experiment runs |
+| 6 | FastAPI development | `app/` with `/predict`, `/health`, `/model-info` endpoints |
+| 7 | Deployment & polish | Dockerfile + CI/CD + deployed API |
 
 ---
 
-## 📁 Repository Structure
+## Project Architecture
 
 ```
-metro-traffic-ml/
-├── data/               # Raw and processed datasets
-├── notebooks/          # Weekly EDA and modeling notebooks
-├── src/                # Preprocessing, features, model logic
-├── app/                # FastAPI application
-├── scripts/            # Download and training scripts
-├── tests/              # Unit and API tests
-└── requirements.txt
+  flightapi.io
+      │
+      ▼
+  data/cache/          ← JSON disk cache (saves credits on re-runs)
+      │
+      ▼
+  data/raw/            ← flights_TUN_CDG.csv · flights_TUN_LHR.csv · flights_TUN_FCO.csv
+      │
+      ▼
+  data/processed/      ← flights_clean.csv (cleaned + feature-engineered)
+      │
+      ▼
+  MLflow               ← experiment tracking · model registry
+      │
+      ▼
+  FastAPI              ← POST /predict → { predicted_price, currency, model_version }
+```
+
+| Component | Technology |
+|-----------|-----------|
+| Ingestion | Python · Requests |
+| Processing | Pandas · Scikit-learn |
+| Modeling | XGBoost · LightGBM |
+| Tracking | MLflow |
+| Serving | FastAPI · Uvicorn · Pydantic |
+| Deployment | Docker |
+
+---
+
+## Repository Structure
+
+```
+flight-price-prediction/
+│
+├── data/
+│   ├── raw/                    # Raw CSVs from ingestion (never edit)
+│   └── processed/              # Cleaned data ready for modeling
+│
+├── notebooks/
+│   ├── 01_EDA.ipynb
+│   └── 02_modeling.ipynb
+│
+├── src/
+│   ├── preprocessing.py
+│   ├── scraper.py
+│   └── train.py
+│
+├── api/
+│   ├── main.py
+│   ├── model.py
+│   └── schemas.py
+│
+├── tests/
+├── mlruns/                     # MLflow artifacts (auto-generated)
+├── .env.example
+├── requirements.txt
+└── README.md
 ```
 
 ---
 
-## 🚀 How to Use
+## How to Use This Repository
 
 ```bash
-# Train models
-python scripts/run_training.py
+# Always dry-run first — costs 0 credits
+python src/data/ingestion.py --dry-run
 
-# Predict via API
+# Collect data (spend credits in stages)
+python src/data/ingestion.py --max-requests 5    # 10 credits
+python src/data/ingestion.py --max-requests 10   # remaining 20 credits
+
+# Or target a single route
+python src/data/ingestion.py --dep TUN --arr CDG
+
+# Preprocess
+python src/data/preprocessing.py --input data/raw/ --output data/processed/flights_clean.csv
+
+# Explore
+jupyter notebook notebooks/01_EDA.ipynb
+
+# Train (MLflow server must be running)
+python src/models/train.py --experiment-name flight-price-prediction
+
+# Register best model
+python src/models/register_model.py --run-id <run-id> --model-name flight-price-regressor
+
+# Serve
+uvicorn app.main:app --reload
+
+# Predict
 curl -X POST "http://localhost:8000/predict" \
   -H "Content-Type: application/json" \
-  -d '{"temp": 288.28, "rain_1h": 0.0, "snow_1h": 0.0,
-       "clouds_all": 40, "weather_main": "Clouds",
-       "holiday": "None", "date_time": "2024-03-09 08:00:00"}'
-```
-
----
-
-## 📄 Citation
-```
-Hogue, J. (2019). Metro Interstate Traffic Volume. UCI ML Repository. https://doi.org/10.24432/C5X60B
+  -d '{"dep_iata":"TUN","arr_iata":"CDG","departure_date":"2026-04-15","return_date":"2026-04-22","cabin_class":"Economy","num_adults":1}'
 ```
